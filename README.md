@@ -1,5 +1,12 @@
 # opendataloader-bench
 
+Chowder's maintained variant of [OpenDataLoader's benchmark](https://github.com/opendataloader-project/opendataloader-bench), with Chowder integration.
+
+This variant adds a Chowder PDF adapter, engine registration, and optional dependency setup.
+The evaluator, corpus, reference Markdown, and other-engine integrations come from upstream.
+The comparison results below are retained from upstream; they do not include a qualified
+Chowder result. See [Running Chowder](#running-chowder) for the integration and its failure contract.
+
 ## 1. About the Project
 
 PDF documents are everywhere, but LLMs can't read them directly. Extracting structured content — headings, tables, reading order — from PDFs is essential for RAG pipelines and document processing workflows.
@@ -114,7 +121,7 @@ Want to run this benchmark yourself or add a new engine? Follow the steps below.
 
 1. **Clone and set up Git LFS**:
    ```sh
-   git clone https://github.com/opendataloader-project/opendataloader-bench
+   git clone https://github.com/chowderai/opendataloader-bench
    cd opendataloader-bench
    git lfs install
    git lfs pull
@@ -139,6 +146,41 @@ Want to run this benchmark yourself or add a new engine? Follow the steps below.
    AGPL/GPL engines (marker, MinerU, PyMuPDF) and commercial engines (nutrient) are not runnable from this repo — their parser code has been removed to avoid license/commercial-tier entanglement. Their `prediction/` results are preserved so the comparison charts still display them.
 
    > Don't have uv? See [installation guide](https://docs.astral.sh/uv/getting-started/installation/)
+
+### Running Chowder
+
+Use Python 3.13+ and place the Chowder source checkout beside this repository:
+
+```text
+workspace/
+  chowder/
+  opendataloader-bench/
+```
+
+The `chowder` optional extra uses an editable `../chowder` source. Follow the Chowder
+README's native build prerequisites before installing this extra. Checkout folder names
+may differ for this benchmark; the sibling engine folder must be named `chowder`.
+
+```sh
+uv sync --extra chowder --extra dev
+uv run --extra chowder python -m pytest tests/test_pdf_parser_chowder.py
+uv run --extra chowder src/run.py --engine chowder --force
+```
+
+The adapter shares one production PDF pipeline run across the inputs. It assembles shard
+results in page order, then uses Chowder's document renderer with HTML tables so TEDS can
+measure row and column spans. It uses internal Chowder APIs; test it against the exact engine
+checkout used for a benchmark. SQL's durable parse-result cache is bypassed.
+
+Every input must produce complete output with unique, contiguous page coverage. Missing,
+incomplete, failed, duplicated, or unidentifiable results fail the run; an empty successfully
+parsed page is valid. Failure diagnostics are written to `prediction/chowder/failures.json`,
+and the runner exits nonzero before evaluation or chart generation. Selected stale Markdown
+outputs are removed before parsing so a failed run cannot reuse them.
+
+Record engine/benchmark revisions, model artifact identities, hardware, runtime configuration,
+and successful document coverage alongside any published Chowder result. Development-run
+archives and unqualified generated Chowder results are not distributed in this checkout.
 
 ### Running the Benchmark
 

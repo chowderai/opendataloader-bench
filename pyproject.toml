@@ -24,6 +24,7 @@ docling = ["docling>=2.84.0"]
 markitdown = ["markitdown[pdf]>=0.1.5"]
 edgeparse = ["edgeparse"]
 liteparse = ["liteparse"]
+chowder = ["chowder"]
 # Convenience groups
 all-safe = [
     "opendataloader-pdf[hybrid]>=2.2.1",
@@ -32,6 +33,9 @@ all-safe = [
     "edgeparse",
     "pypdf>=6.10.2",
 ]
+
+[tool.uv.sources]
+chowder = { path = "../chowder", editable = true }
 
 [build-system]
 requires = ["hatchling"]

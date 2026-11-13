@@ -1,7 +1,7 @@
 Faker
 39.0.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/faker-39.0.0.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/faker-39.0.0.dist-info/licenses/LICENSE.txt
 Copyright (c) 2012 Daniele Faraglia
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -26,7 +26,7 @@ THE SOFTWARE.
 Jinja2
 3.1.6
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/jinja2-3.1.6.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/jinja2-3.1.6.dist-info/licenses/LICENSE.txt
 Copyright 2007 Pallets
 
 Redistribution and use in source and binary forms, with or without
@@ -60,7 +60,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 MarkupSafe
 3.0.3
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/markupsafe-3.0.3.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/markupsafe-3.0.3.dist-info/licenses/LICENSE.txt
 Copyright 2010 Pallets
 
 Redistribution and use in source and binary forms, with or without
@@ -94,7 +94,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 PyYAML
 6.0.3
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pyyaml-6.0.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pyyaml-6.0.3.dist-info/licenses/LICENSE
 Copyright (c) 2017-2021 Ingy döt Net
 Copyright (c) 2006-2016 Kirill Simonov
 
@@ -120,7 +120,7 @@ SOFTWARE.
 Pygments
 2.19.2
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pygments-2.19.2.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pygments-2.19.2.dist-info/licenses/LICENSE
 Copyright (c) 2006-2022 by the respective authors (see AUTHORS file).
 All rights reserved.
 
@@ -151,7 +151,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 RapidFuzz
 3.14.3
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/rapidfuzz-3.14.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/rapidfuzz-3.14.3.dist-info/licenses/LICENSE
 Copyright © 2020-present Max Bachmann
 Copyright © 2011 Adam Cohen
 
@@ -178,7 +178,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 accelerate
 1.12.0
 Apache Software License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/accelerate-1.12.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/accelerate-1.12.0.dist-info/licenses/LICENSE
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -385,7 +385,7 @@ Apache Software License
 annotated-types
 0.7.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/annotated_types-0.7.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/annotated_types-0.7.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2022 the contributors
@@ -424,7 +424,7 @@ UNKNOWN
 attrs
 25.4.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/attrs-25.4.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/attrs-25.4.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2015 Hynek Schlawack and the attrs contributors
@@ -451,7 +451,7 @@ SOFTWARE.
 beautifulsoup4
 4.14.3
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/beautifulsoup4-4.14.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/beautifulsoup4-4.14.3.dist-info/licenses/LICENSE
 Beautiful Soup is made available under the MIT license:
 
  Copyright (c) Leonard Richardson
@@ -488,7 +488,7 @@ Isaac Muse
 certifi
 2025.11.12
 Mozilla Public License 2.0 (MPL 2.0)
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/certifi-2025.11.12.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/certifi-2025.11.12.dist-info/licenses/LICENSE
 This package contains a modified version of ca-bundle.crt:
 
 ca-bundle.crt -- Bundle of CA Root Certificates
@@ -514,7 +514,7 @@ one at http://mozilla.org/MPL/2.0/.
 cffi
 2.0.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/cffi-2.0.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/cffi-2.0.0.dist-info/licenses/LICENSE
 
 Except when otherwise stated (look for LICENSE files in directories or
 information at the beginning of each file) all software and
@@ -543,7 +543,7 @@ documentation is licensed as follows:
 charset-normalizer
 3.4.4
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/charset_normalizer-3.4.4.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/charset_normalizer-3.4.4.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2025 TAHRI Ahmed R.
@@ -570,7 +570,7 @@ SOFTWARE.
 click
 8.3.1
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/click-8.3.1.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/click-8.3.1.dist-info/licenses/LICENSE.txt
 Copyright 2014 Pallets
 
 Redistribution and use in source and binary forms, with or without
@@ -604,7 +604,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 coloredlogs
 15.0.1
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/coloredlogs-15.0.1.dist-info/LICENSE.txt
+.venv/lib/python3.13/site-packages/coloredlogs-15.0.1.dist-info/LICENSE.txt
 Copyright (c) 2020 Peter Odding
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -630,7 +630,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 colorlog
 6.10.1
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/colorlog-6.10.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/colorlog-6.10.1.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2012-2021 Sam Clements <sam@borntyping.co.uk>
@@ -656,7 +656,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 contourpy
 1.3.3
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/contourpy-1.3.3.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/contourpy-1.3.3.dist-info/LICENSE
 BSD 3-Clause License
 
 Copyright (c) 2021-2025, ContourPy Developers.
@@ -691,7 +691,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 cryptography
 46.0.3
 Apache-2.0 OR BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/cryptography-46.0.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/cryptography-46.0.3.dist-info/licenses/LICENSE
 This software is made available under the terms of *either* of the licenses
 found in LICENSE.APACHE or LICENSE.BSD. Contributions to cryptography are made
 under the terms of *both* these licenses.
@@ -700,7 +700,7 @@ under the terms of *both* these licenses.
 cycler
 0.12.1
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/cycler-0.12.1.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/cycler-0.12.1.dist-info/LICENSE
 Copyright (c) 2015, matplotlib project
 All rights reserved.
 
@@ -732,7 +732,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 defusedxml
 0.7.1
 Python Software Foundation License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/defusedxml-0.7.1.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/defusedxml-0.7.1.dist-info/LICENSE
 PYTHON SOFTWARE FOUNDATION LICENSE VERSION 2
 --------------------------------------------
 
@@ -787,7 +787,7 @@ Agreement.
 dill
 0.4.0
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/dill-0.4.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/dill-0.4.0.dist-info/LICENSE
 Copyright (c) 2004-2016 California Institute of Technology.
 Copyright (c) 2016-2025 The Uncertainty Quantification Foundation.
 All rights reserved.
@@ -828,7 +828,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 docling
 2.66.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/docling-2.66.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/docling-2.66.0.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2024 International Business Machines
@@ -855,7 +855,7 @@ SOFTWARE.
 docling-core
 2.57.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/docling_core-2.57.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/docling_core-2.57.0.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2024 International Business Machines
@@ -881,7 +881,7 @@ SOFTWARE.
 docling-ibm-models
 3.10.3
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/docling_ibm_models-3.10.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/docling_ibm_models-3.10.3.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2024 International Business Machines
@@ -908,7 +908,7 @@ SOFTWARE.
 docling-parse
 4.7.2
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/docling_parse-4.7.2.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/docling_parse-4.7.2.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) [year] [fullname]
@@ -935,7 +935,7 @@ SOFTWARE.
 et_xmlfile
 2.0.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/et_xmlfile-2.0.0.dist-info/LICENCE.python
+.venv/lib/python3.13/site-packages/et_xmlfile-2.0.0.dist-info/LICENCE.python
 et_xml is licensed under the MIT license; see the file LICENCE for details.
 
 et_xml includes code from the Python standard library, which is licensed under
@@ -1239,7 +1239,7 @@ PERFORMANCE OF THIS SOFTWARE.
 filelock
 3.20.1
 Unlicense
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/filelock-3.20.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/filelock-3.20.1.dist-info/licenses/LICENSE
 This is free and unencumbered software released into the public domain.
 
 Anyone is free to copy, modify, publish, use, compile, sell, or
@@ -1269,7 +1269,7 @@ For more information, please refer to <http://unlicense.org>
 filetype
 1.2.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/filetype-1.2.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/filetype-1.2.0.dist-info/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2016 Tomás Aparicio
@@ -1302,7 +1302,7 @@ UNKNOWN
 fonttools
 4.61.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/fonttools-4.61.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/fonttools-4.61.1.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2017 Just van Rossum
@@ -1329,7 +1329,7 @@ SOFTWARE.
 fsspec
 2025.12.0
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/fsspec-2025.12.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/fsspec-2025.12.0.dist-info/licenses/LICENSE
 BSD 3-Clause License
 
 Copyright (c) 2018, Martin Durant
@@ -1364,7 +1364,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 hf-xet
 1.2.0
 Apache-2.0
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/hf_xet-1.2.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/hf_xet-1.2.0.dist-info/licenses/LICENSE
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -1571,7 +1571,7 @@ Apache-2.0
 huggingface-hub
 0.36.0
 Apache Software License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/huggingface_hub-0.36.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/huggingface_hub-0.36.0.dist-info/LICENSE
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -1778,7 +1778,7 @@ Apache Software License
 humanfriendly
 10.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/humanfriendly-10.0.dist-info/LICENSE.txt
+.venv/lib/python3.13/site-packages/humanfriendly-10.0.dist-info/LICENSE.txt
 Copyright (c) 2021 Peter Odding
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -1804,7 +1804,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 idna
 3.11
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/idna-3.11.dist-info/licenses/LICENSE.md
+.venv/lib/python3.13/site-packages/idna-3.11.dist-info/licenses/LICENSE.md
 BSD 3-Clause License
 
 Copyright (c) 2013-2025, Kim Davies and contributors.
@@ -1841,7 +1841,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 jsonlines
 4.0.0
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/jsonlines-4.0.0.dist-info/LICENSE.rst
+.venv/lib/python3.13/site-packages/jsonlines-4.0.0.dist-info/LICENSE.rst
 *(This is the OSI approved 3-clause "New BSD License".)*
 
 Copyright © 2016, wouter bolsterlee
@@ -1877,7 +1877,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 jsonref
 1.1.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/jsonref-1.1.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/jsonref-1.1.0.dist-info/licenses/LICENSE
 The MIT License
 
 Copyright (C) 2013 Chase Sterling
@@ -1903,7 +1903,7 @@ THE SOFTWARE.
 jsonschema
 4.25.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/jsonschema-4.25.1.dist-info/licenses/COPYING
+.venv/lib/python3.13/site-packages/jsonschema-4.25.1.dist-info/licenses/COPYING
 Copyright (c) 2013 Julian Berman
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -1928,7 +1928,7 @@ THE SOFTWARE.
 jsonschema-specifications
 2025.9.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING
+.venv/lib/python3.13/site-packages/jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING
 Copyright (c) 2022 Julian Berman
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -1953,7 +1953,7 @@ THE SOFTWARE.
 kiwisolver
 1.4.9
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/kiwisolver-1.4.9.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/kiwisolver-1.4.9.dist-info/licenses/LICENSE
 =========================
  The Kiwi licensing terms
 =========================
@@ -2030,7 +2030,7 @@ to indicate the copyright and license terms:
 latex2mathml
 3.78.1
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/latex2mathml-3.78.1.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/latex2mathml-3.78.1.dist-info/LICENSE
 MIT License
 
 Copyright (c) 2016 Ronie Martinez
@@ -2057,7 +2057,7 @@ SOFTWARE.
 lxml
 6.0.2
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/lxml-6.0.2.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/lxml-6.0.2.dist-info/licenses/LICENSE.txt
 BSD 3-Clause License
 
 Copyright (c) 2004 Infrae. All rights reserved.
@@ -2100,7 +2100,7 @@ UNKNOWN
 markdown-it-py
 4.0.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/markdown_it_py-4.0.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/markdown_it_py-4.0.0.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2020 ExecutableBookProject
@@ -2127,7 +2127,7 @@ SOFTWARE.
 markdownify
 1.2.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/markdownify-1.2.2.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/markdownify-1.2.2.dist-info/LICENSE
 The MIT License (MIT)
 
 Copyright 2012-2018 Matthew Tretter
@@ -2160,7 +2160,7 @@ UNKNOWN
 marko
 2.2.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/marko-2.2.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/marko-2.2.1.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2019 Frost Ming
@@ -2187,7 +2187,7 @@ SOFTWARE.
 matplotlib
 3.10.8
 Python Software Foundation License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/matplotlib-3.10.8.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/matplotlib-3.10.8.dist-info/LICENSE
 License agreement for matplotlib versions 1.3.0 and later
 =========================================================
 
@@ -2982,7 +2982,7 @@ License:
 mdurl
 0.1.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/mdurl-0.1.2.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/mdurl-0.1.2.dist-info/LICENSE
 Copyright (c) 2015 Vitaly Puzrin, Alex Kocharin.
 Copyright (c) 2021 Taneli Hukkinen
 
@@ -3034,7 +3034,7 @@ IN THE SOFTWARE.
 mpire
 2.10.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/mpire-2.10.2.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/mpire-2.10.2.dist-info/LICENSE
 MIT License
 
 Copyright (c) 2023 Sybren Jansen
@@ -3061,7 +3061,7 @@ SOFTWARE.
 mpmath
 1.3.0
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/mpmath-1.3.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/mpmath-1.3.0.dist-info/LICENSE
 Copyright (c) 2005-2021 Fredrik Johansson and mpmath contributors
 
 All rights reserved.
@@ -3094,7 +3094,7 @@ DAMAGE.
 multiprocess
 0.70.18
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/multiprocess-0.70.18.dist-info/COPYING
+.venv/lib/python3.13/site-packages/multiprocess-0.70.18.dist-info/COPYING
 Copyright (c) 2006-2008, R Oudkerk
 
 All rights reserved.
@@ -3128,7 +3128,7 @@ SUCH DAMAGE.
 networkx
 3.6.1
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/networkx-3.6.1.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/networkx-3.6.1.dist-info/licenses/LICENSE.txt
 NetworkX is distributed with the 3-clause BSD license.
 
 ::
@@ -3171,7 +3171,7 @@ NetworkX is distributed with the 3-clause BSD license.
 numpy
 2.4.0
 BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/numpy-2.4.0.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/numpy-2.4.0.dist-info/licenses/LICENSE.txt
 Copyright (c) 2005-2025, NumPy Developers.
 All rights reserved.
 
@@ -4112,7 +4112,7 @@ License: LGPL-2.1-or-later
 ocrmac
 1.0.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/ocrmac-1.0.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/ocrmac-1.0.0.dist-info/LICENSE
 MIT License
 
 Copyright (c) 2022 Maximilian Strauss 
@@ -4139,7 +4139,7 @@ SOFTWARE.
 omegaconf
 2.3.0
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/omegaconf-2.3.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/omegaconf-2.3.0.dist-info/LICENSE
 BSD 3-Clause License
 
 Copyright (c) 2018, Omry Yadan
@@ -4174,7 +4174,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 onnxruntime
 1.20.1
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/onnxruntime/LICENSE
+.venv/lib/python3.13/site-packages/onnxruntime/LICENSE
 MIT License
 
 Copyright (c) Microsoft Corporation
@@ -4201,7 +4201,7 @@ SOFTWARE.
 opencv-python
 4.11.0.86
 Apache Software License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/cv2/LICENSE-3RD-PARTY.txt
+.venv/lib/python3.13/site-packages/cv2/LICENSE-3RD-PARTY.txt
 OpenCV library is redistributed within opencv-python package.
 This license applies to OpenCV binary in the directory cv2/.
 
@@ -7297,7 +7297,7 @@ SOFTWARE.
 opendataloader-bench
 0.1.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/opendataloader_bench-0.1.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/opendataloader_bench-0.1.0.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) 2025 opendataloader-project
@@ -7324,7 +7324,7 @@ SOFTWARE.
 opendataloader-pdf
 1.5.1
 MPL-2.0
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/opendataloader_pdf/LICENSE
+.venv/lib/python3.13/site-packages/opendataloader_pdf/LICENSE
 Mozilla Public License, version 2.0
 
 1. Definitions
@@ -7692,7 +7692,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 openpyxl
 3.1.5
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/openpyxl-3.1.5.dist-info/LICENCE.rst
+.venv/lib/python3.13/site-packages/openpyxl-3.1.5.dist-info/LICENCE.rst
 This software is under the MIT Licence
 ======================================
 
@@ -7721,7 +7721,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 packaging
 25.0
 Apache Software License; BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/packaging-25.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/packaging-25.0.dist-info/licenses/LICENSE
 This software is made available under the terms of *either* of the licenses
 found in LICENSE.APACHE or LICENSE.BSD. Contributions to this software is made
 under the terms of *both* these licenses.
@@ -7730,7 +7730,7 @@ under the terms of *both* these licenses.
 pandas
 2.3.3
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pandas-2.3.3.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/pandas-2.3.3.dist-info/LICENSE
 BSD 3-Clause License
 
 Copyright (c) 2008-2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team
@@ -8985,7 +8985,7 @@ third-party archives.
 pdf2image
 1.17.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pdf2image-1.17.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/pdf2image-1.17.0.dist-info/LICENSE
 MIT License
 
 Copyright (c) 2017 Edouard Belval
@@ -9012,7 +9012,7 @@ SOFTWARE.
 pdfminer.six
 20251107
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pdfminer_six-20251107.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pdfminer_six-20251107.dist-info/licenses/LICENSE
 Copyright (c) 2004-2016  Yusuke Shinyama <yusuke at shinyama dot jp>
 
 Permission is hereby granted, free of charge, to any person
@@ -9040,7 +9040,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 pillow
 11.3.0
 MIT-CMU
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pillow-11.3.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pillow-11.3.0.dist-info/licenses/LICENSE
 The Python Imaging Library (PIL) is
 
     Copyright © 1997-2011 by Secret Labs AB
@@ -10533,7 +10533,7 @@ the FAQ for more information on the distribution of modified source versions.
 pluggy
 1.6.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pluggy-1.6.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pluggy-1.6.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2015 holger krekel (rather uses bitbucket/hpk42)
@@ -10560,7 +10560,7 @@ SOFTWARE.
 polyfactory
 3.2.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/polyfactory-3.2.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/polyfactory-3.2.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2021, 2022, 2023 Litestar Org.
@@ -10587,7 +10587,7 @@ SOFTWARE.
 protobuf
 6.33.2
 3-Clause BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/protobuf-6.33.2.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/protobuf-6.33.2.dist-info/LICENSE
 Copyright 2008 Google Inc.  All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -10625,7 +10625,7 @@ support library is itself covered by the above license.
 psutil
 7.2.0
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/psutil-7.2.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/psutil-7.2.0.dist-info/LICENSE
 BSD 3-Clause License
 
 Copyright (c) 2009, Jay Loden, Dave Daeschler, Giampaolo Rodola
@@ -10660,7 +10660,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 py-cpuinfo
 9.0.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/py_cpuinfo-9.0.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/py_cpuinfo-9.0.0.dist-info/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2014-2022 Matthew Brennan Jones <matthew.brennan.jones@gmail.com>
@@ -10686,7 +10686,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 pyclipper
 1.4.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pyclipper-1.4.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pyclipper-1.4.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2015 Gregor Ratajc, Lukas Treyer, Maxime Chalton
@@ -10713,7 +10713,7 @@ SOFTWARE.
 pycparser
 2.23
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pycparser-2.23.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/pycparser-2.23.dist-info/LICENSE
 pycparser -- A C parser in Python
 
 Copyright (c) 2008-2022, Eli Bendersky
@@ -10746,7 +10746,7 @@ OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 pydantic
 2.12.5
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pydantic-2.12.5.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pydantic-2.12.5.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.
@@ -10773,7 +10773,7 @@ SOFTWARE.
 pydantic-settings
 2.12.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pydantic_settings-2.12.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pydantic_settings-2.12.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2022 Samuel Colvin and other contributors
@@ -10800,7 +10800,7 @@ SOFTWARE.
 pydantic_core
 2.41.5
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pydantic_core-2.41.5.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pydantic_core-2.41.5.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2022 Samuel Colvin
@@ -10827,7 +10827,7 @@ SOFTWARE.
 pylatexenc
 2.10
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pylatexenc-2.10.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/pylatexenc-2.10.dist-info/licenses/LICENSE.txt
 The MIT License (MIT)
 
 Copyright (c) 2015-2019 Philippe Faist
@@ -10860,7 +10860,7 @@ UNKNOWN
 pyobjc-framework-Cocoa
 12.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pyobjc_framework_cocoa-12.1.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/pyobjc_framework_cocoa-12.1.dist-info/licenses/LICENSE.txt
 (This is the MIT license, note that libffi-src is a separate product with its own license)
 
 Copyright 2002, 2003 - Bill Bumgarner, Ronald Oussoren, Steve Majewski, Lele Gaifax, et.al.
@@ -10882,7 +10882,7 @@ UNKNOWN
 pyobjc-framework-Quartz
 12.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pyobjc_framework_quartz-12.1.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/pyobjc_framework_quartz-12.1.dist-info/licenses/LICENSE.txt
 (This is the MIT license, note that libffi-src is a separate product with its own license)
 
 Copyright 2002, 2003 - Bill Bumgarner, Ronald Oussoren, Steve Majewski, Lele Gaifax, et.al.
@@ -10904,7 +10904,7 @@ UNKNOWN
 pyparsing
 3.3.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pyparsing-3.3.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/pyparsing-3.3.1.dist-info/licenses/LICENSE
 Copyright (c) 2003-2025  Paul McGuire
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -10936,7 +10936,7 @@ UNKNOWN
 python-dateutil
 2.9.0.post0
 Apache Software License; BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/python_dateutil-2.9.0.post0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/python_dateutil-2.9.0.post0.dist-info/LICENSE
 Copyright 2017- Paul Ganssle <paul@ganssle.io>
 Copyright 2017- dateutil contributors (see AUTHORS file)
 
@@ -10995,7 +10995,7 @@ The above BSD License Applies to all code, even that also covered by Apache 2.0.
 python-docx
 1.2.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/python_docx-1.2.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/python_docx-1.2.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 Copyright (c) 2013 Steve Canny, https://github.com/scanny
 
@@ -11021,7 +11021,7 @@ THE SOFTWARE.
 python-dotenv
 1.2.1
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/python_dotenv-1.2.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/python_dotenv-1.2.1.dist-info/licenses/LICENSE
 Copyright (c) 2014, Saurabh Kumar (python-dotenv), 2013, Ted Tieken (django-dotenv-rw), 2013, Jacob Kaplan-Moss (django-dotenv)
 
 Redistribution and use in source and binary forms, with or without modification,
@@ -11054,7 +11054,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 python-pptx
 1.0.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/python_pptx-1.0.2.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/python_pptx-1.0.2.dist-info/LICENSE
 The MIT License (MIT)
 Copyright (c) 2013 Steve Canny, https://github.com/scanny
 
@@ -11080,7 +11080,7 @@ THE SOFTWARE.
 pytz
 2025.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/pytz-2025.2.dist-info/LICENSE.txt
+.venv/lib/python3.13/site-packages/pytz-2025.2.dist-info/LICENSE.txt
 Copyright (c) 2003-2019 Stuart Bishop <stuart@stuartbishop.net>
 
 Permission is hereby granted, free of charge, to any person obtaining a
@@ -11111,7 +11111,7 @@ UNKNOWN
 referencing
 0.37.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/referencing-0.37.0.dist-info/licenses/COPYING
+.venv/lib/python3.13/site-packages/referencing-0.37.0.dist-info/licenses/COPYING
 Copyright (c) 2022 Julian Berman
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -11136,7 +11136,7 @@ THE SOFTWARE.
 regex
 2025.11.3
 Apache-2.0 AND CNRI-Python
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/regex-2025.11.3.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/regex-2025.11.3.dist-info/licenses/LICENSE.txt
 This work was derived from the 're' module of CPython 2.6 and CPython 3.1,
 copyright (c) 1998-2001 by Secret Labs AB and licensed under CNRI's Python 1.6
 license.
@@ -11350,7 +11350,7 @@ All additions and alterations are licensed under the Apache 2.0 License.
 requests
 2.32.5
 Apache Software License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/requests-2.32.5.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/requests-2.32.5.dist-info/licenses/LICENSE
 
                                  Apache License
                            Version 2.0, January 2004
@@ -11531,7 +11531,7 @@ Apache Software License
 rich
 14.2.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/rich-14.2.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/rich-14.2.0.dist-info/LICENSE
 Copyright (c) 2020 Will McGugan
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -11556,7 +11556,7 @@ SOFTWARE.
 rpds-py
 0.30.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/rpds_py-0.30.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/rpds_py-0.30.0.dist-info/licenses/LICENSE
 Copyright (c) 2023 Julian Berman
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -11581,7 +11581,7 @@ THE SOFTWARE.
 rtree
 1.4.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/rtree-1.4.1.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/rtree-1.4.1.dist-info/licenses/LICENSE.txt
 The MIT License (MIT)
 
 Copyright (c) 2018: Sean C. Gillies, Howard Butler and contributors
@@ -11608,7 +11608,7 @@ OR OTHER DEALINGS IN THE SOFTWARE.
 safetensors
 0.7.0
 Apache Software License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/safetensors-0.7.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/safetensors-0.7.0.dist-info/licenses/LICENSE
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
@@ -11815,7 +11815,7 @@ Apache Software License
 scipy
 1.16.3
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/scipy-1.16.3.dist-info/LICENSE.txt
+.venv/lib/python3.13/site-packages/scipy-1.16.3.dist-info/LICENSE.txt
 Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.
 All rights reserved.
 
@@ -12755,7 +12755,7 @@ License: LGPL-2.1-or-later
 semchunk
 2.2.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/semchunk-2.2.2.dist-info/licenses/LICENCE
+.venv/lib/python3.13/site-packages/semchunk-2.2.2.dist-info/licenses/LICENCE
 Copyright (c) 2024 Umar Butler
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -12779,7 +12779,7 @@ SOFTWARE.
 shapely
 2.1.2
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/shapely-2.1.2.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/shapely-2.1.2.dist-info/licenses/LICENSE.txt
 BSD 3-Clause License
 
 Copyright (c) 2007, Sean C. Gillies. 2019, Casper van der Wel. 2007-2022, Shapely Contributors.
@@ -12814,7 +12814,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 shellingham
 1.5.4
 ISC License (ISCL)
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/shellingham-1.5.4.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/shellingham-1.5.4.dist-info/LICENSE
 Copyright (c) 2018, Tzu-ping Chung <uranusjr@gmail.com>
 
 Permission to use, copy, modify, and distribute this software for any
@@ -12833,7 +12833,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 six
 1.17.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/six-1.17.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/six-1.17.0.dist-info/LICENSE
 Copyright (c) 2010-2024 Benjamin Peterson
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of
@@ -12857,7 +12857,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 soupsieve
 2.8.1
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/soupsieve-2.8.1.dist-info/licenses/LICENSE.md
+.venv/lib/python3.13/site-packages/soupsieve-2.8.1.dist-info/licenses/LICENSE.md
 MIT License
 
 Copyright (c) 2018 - 2025 Isaac Muse <isaacmuse@gmail.com>
@@ -12884,7 +12884,7 @@ SOFTWARE.
 sympy
 1.14.0
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/sympy-1.14.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/sympy-1.14.0.dist-info/licenses/LICENSE
 Copyright (c) 2006-2023 SymPy Development Team
 
 All rights reserved.
@@ -13043,7 +13043,7 @@ SOFTWARE.
 tabulate
 0.9.0
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tabulate-0.9.0.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/tabulate-0.9.0.dist-info/LICENSE
 Copyright (c) 2011-2020 Sergey Astanin and contributors
 
 Permission is hereby granted, free of charge, to any person obtaining
@@ -13075,7 +13075,7 @@ UNKNOWN
 torch
 2.9.1
 BSD-3-Clause
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/torch-2.9.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/torch-2.9.1.dist-info/licenses/LICENSE
 From PyTorch:
 
 Copyright (c) 2016-     Facebook, Inc            (Adam Paszke)
@@ -13167,477 +13167,477 @@ compatibly licensed.  We list these here.
 
 Name: DCGM
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/LICENSE
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/LICENSE
 
 Name: FP16
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/FP16
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/FP16/LICENSE
+Files: pytorch/pytorch/third_party/FP16
+  For details, see the files concatenated below: pytorch/pytorch/third_party/FP16/LICENSE
 
 Name: FXdiv
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/FXdiv
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/FXdiv/LICENSE
+Files: pytorch/pytorch/third_party/FXdiv
+  For details, see the files concatenated below: pytorch/pytorch/third_party/FXdiv/LICENSE
 
 Name: NNPACK
 License: BSD-2-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NNPACK
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NNPACK/LICENSE
+Files: pytorch/pytorch/third_party/NNPACK
+  For details, see the files concatenated below: pytorch/pytorch/third_party/NNPACK/LICENSE
 
 Name: NVTX
 License: Apache-2.0 with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/LICENSE.txt
+Files: pytorch/pytorch/third_party/NVTX
+  For details, see the files concatenated below: pytorch/pytorch/third_party/NVTX/LICENSE.txt
 
 Name: VulkanMemoryAllocator
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/VulkanMemoryAllocator
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/VulkanMemoryAllocator/LICENSE.txt
+Files: pytorch/pytorch/third_party/VulkanMemoryAllocator
+  For details, see the files concatenated below: pytorch/pytorch/third_party/VulkanMemoryAllocator/LICENSE.txt
 
 Name: XNNPACK
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/XNNPACK
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/XNNPACK/LICENSE
+Files: pytorch/pytorch/third_party/XNNPACK
+  For details, see the files concatenated below: pytorch/pytorch/third_party/XNNPACK/LICENSE
 
 Name: aiter
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/aiter
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/aiter/LICENSE
+Files: pytorch/pytorch/third_party/aiter
+  For details, see the files concatenated below: pytorch/pytorch/third_party/aiter/LICENSE
 
 Name: benchmark
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/benchmark,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/benchmark,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/benchmark
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/benchmark/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/benchmark/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/benchmark/LICENSE
+Files: pytorch/pytorch/third_party/benchmark,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/benchmark,
+     pytorch/pytorch/third_party/protobuf/third_party/benchmark
+  For details, see the files concatenated below: pytorch/pytorch/third_party/benchmark/LICENSE,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/benchmark/LICENSE,
+     pytorch/pytorch/third_party/protobuf/third_party/benchmark/LICENSE
 
 Name: boost-vcpkg-helpers
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/boost-vcpkg-helpers
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/boost-vcpkg-helpers/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/boost-vcpkg-helpers
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/boost-vcpkg-helpers/LICENSE.txt
 
 Name: cJSON
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON/LICENSE
 
 Name: catch2
 License: BSL-1.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/catch2
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/catch2/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/catch2
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/catch2/LICENSE.txt
 
 Name: clog
 License: BSD-2-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cpuinfo/deps/clog,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cpuinfo/deps/clog
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cpuinfo/deps/clog/LICENSE
+Files: pytorch/pytorch/third_party/fbgemm/external/cpuinfo/deps/clog,
+     pytorch/pytorch/third_party/cpuinfo/deps/clog
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE,
+     pytorch/pytorch/third_party/cpuinfo/deps/clog/LICENSE
 
 Name: colorama
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama/LICENSE.txt
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama/LICENSE.txt
 
 Name: composable_kernel
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/composable_kernel,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/composable_kernel,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/aiter/3rdparty/composable_kernel,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/composable_kernel
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/composable_kernel/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/composable_kernel/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/aiter/3rdparty/composable_kernel/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/composable_kernel/LICENSE
+Files: pytorch/pytorch/third_party/composable_kernel,
+     pytorch/pytorch/third_party/fbgemm/external/composable_kernel,
+     pytorch/pytorch/third_party/aiter/3rdparty/composable_kernel,
+     pytorch/pytorch/third_party/flash-attention/csrc/composable_kernel
+  For details, see the files concatenated below: pytorch/pytorch/third_party/composable_kernel/LICENSE,
+     pytorch/pytorch/third_party/fbgemm/external/composable_kernel/LICENSE,
+     pytorch/pytorch/third_party/aiter/3rdparty/composable_kernel/LICENSE,
+     pytorch/pytorch/third_party/flash-attention/csrc/composable_kernel/LICENSE
 
 Name: cpp-httplib
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/cpp-httplib
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/cpp-httplib/LICENSE
+Files: pytorch/pytorch/third_party/cpp-httplib
+  For details, see the files concatenated below: pytorch/pytorch/third_party/cpp-httplib/LICENSE
 
 Name: cpplint
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint/LICENSE
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint/LICENSE
 
 Name: cpr
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/LICENSE
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/LICENSE
 
 Name: cpuinfo
 License: BSD-2-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cpuinfo,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cpuinfo
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cpuinfo/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cpuinfo/LICENSE
+Files: pytorch/pytorch/third_party/fbgemm/external/cpuinfo,
+     pytorch/pytorch/third_party/cpuinfo
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/external/cpuinfo/LICENSE,
+     pytorch/pytorch/third_party/cpuinfo/LICENSE
 
 Name: cudnn_frontend
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/cudnn_frontend
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/cudnn_frontend/LICENSE.txt
+Files: pytorch/pytorch/third_party/cudnn_frontend
+  For details, see the files concatenated below: pytorch/pytorch/third_party/cudnn_frontend/LICENSE.txt
 
 Name: cutlass
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cutlass,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/cutlass,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cutlass
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cutlass/LICENSE.txt,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/cutlass/LICENSE.txt,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cutlass/LICENSE.txt
+Files: pytorch/pytorch/third_party/fbgemm/external/cutlass,
+     pytorch/pytorch/third_party/flash-attention/csrc/cutlass,
+     pytorch/pytorch/third_party/cutlass
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/external/cutlass/LICENSE.txt,
+     pytorch/pytorch/third_party/flash-attention/csrc/cutlass/LICENSE.txt,
+     pytorch/pytorch/third_party/cutlass/LICENSE.txt
 
 Name: dart
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/dart
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/dart/LICENSE
+Files: pytorch/pytorch/third_party/flatbuffers/dart
+  For details, see the files concatenated below: pytorch/pytorch/third_party/flatbuffers/dart/LICENSE
 
 Name: docs
 License: Apache-2.0 with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/docs
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/docs/LICENSE.txt
+Files: pytorch/pytorch/third_party/NVTX/docs
+  For details, see the files concatenated below: pytorch/pytorch/third_party/NVTX/docs/LICENSE.txt
 
 Name: doctest
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest/LICENSE.txt
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest/LICENSE.txt
 
 Name: duktape-1.5.2
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2/LICENSE.txt
 
 Name: duktape-1.8.0
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0/LICENSE.txt
 
 Name: dynolog
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/LICENSE
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/LICENSE
 
 Name: etw
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/exporters/etw/include/opentelemetry/exporters/etw
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/exporters/etw/include/opentelemetry/exporters/etw/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/exporters/etw/include/opentelemetry/exporters/etw
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/exporters/etw/include/opentelemetry/exporters/etw/LICENSE
 
 Name: expected
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/expected
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/expected/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/expected
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/expected/LICENSE
 
 Name: fbgemm
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/LICENSE
+Files: pytorch/pytorch/third_party/fbgemm
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/LICENSE
 
 Name: ffnvcodec
 License: MIT with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/ffnvcodec
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/ffnvcodec/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/ffnvcodec
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/ffnvcodec/LICENSE.txt
 
 Name: flash-attention
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/LICENSE
+Files: pytorch/pytorch/third_party/flash-attention
+  For details, see the files concatenated below: pytorch/pytorch/third_party/flash-attention/LICENSE
 
 Name: flatbuffers
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/LICENSE
+Files: pytorch/pytorch/third_party/flatbuffers
+  For details, see the files concatenated below: pytorch/pytorch/third_party/flatbuffers/LICENSE
 
 Name: fmt
 License: MIT with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fmt,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/fmt,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fmt/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/fmt/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt/LICENSE.rst
+Files: pytorch/pytorch/third_party/fmt,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/fmt,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fmt/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/fmt/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt/LICENSE.rst
 
 Name: gemmlowp
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/gemmlowp/gemmlowp
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/gemmlowp/gemmlowp/LICENSE
+Files: pytorch/pytorch/third_party/gemmlowp/gemmlowp
+  For details, see the files concatenated below: pytorch/pytorch/third_party/gemmlowp/gemmlowp/LICENSE
 
 Name: generator
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/scripts/generator,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/scripts/generator
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/scripts/generator/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/scripts/generator/LICENSE
+Files: pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/scripts/generator,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/scripts/generator
+  For details, see the files concatenated below: pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/scripts/generator/LICENSE,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator/LICENSE,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/scripts/generator/LICENSE
 
 Name: gettimeofday
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/gettimeofday
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/gettimeofday/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/gettimeofday
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/gettimeofday/LICENSE
 
 Name: gloo
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/gloo
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/gloo/LICENSE
+Files: pytorch/pytorch/third_party/gloo
+  For details, see the files concatenated below: pytorch/pytorch/third_party/gloo/LICENSE
 
 Name: googlemock
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/LICENSE
+Files: pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock
+  For details, see the files concatenated below: pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/LICENSE,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/LICENSE
 
 Name: googletest
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googletest
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googletest/LICENSE
+Files: pytorch/pytorch/third_party/tensorpipe/third_party/googletest,
+     pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googletest,
+     pytorch/pytorch/third_party/fbgemm/external/googletest,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googletest,
+     pytorch/pytorch/third_party/googletest,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/googletest,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/googletest
+  For details, see the files concatenated below: pytorch/pytorch/third_party/tensorpipe/third_party/googletest/LICENSE,
+     pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googletest/LICENSE,
+     pytorch/pytorch/third_party/fbgemm/external/googletest/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/LICENSE,
+     pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googletest/LICENSE,
+     pytorch/pytorch/third_party/googletest/LICENSE,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/LICENSE,
+     pytorch/pytorch/third_party/opentelemetry-cpp/third_party/googletest/LICENSE,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/LICENSE,
+     pytorch/pytorch/third_party/protobuf/third_party/googletest/googletest/LICENSE
 
 Name: gtest
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/mkl-dnn/tests/gtests/gtest
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/mkl-dnn/tests/gtests/gtest/LICENSE
+Files: pytorch/pytorch/third_party/ideep/mkl-dnn/tests/gtests/gtest
+  For details, see the files concatenated below: pytorch/pytorch/third_party/ideep/mkl-dnn/tests/gtests/gtest/LICENSE
 
 Name: hipify_torch
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/hipify_torch
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/hipify_torch/LICENSE.txt
+Files: pytorch/pytorch/third_party/fbgemm/external/hipify_torch
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/external/hipify_torch/LICENSE.txt
 
 Name: hstu
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/experimental/hstu
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/experimental/hstu/LICENSE
+Files: pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/experimental/hstu
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/experimental/hstu/LICENSE
 
 Name: hungarian
 License: Permissive (free to use)
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/hungarian
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/hungarian/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/hungarian
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/hungarian/LICENSE.txt
 
 Name: ideep
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/LICENSE
+Files: pytorch/pytorch/third_party/ideep
+  For details, see the files concatenated below: pytorch/pytorch/third_party/ideep/LICENSE
 
 Name: irrlicht
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/irrlicht
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/irrlicht/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/irrlicht
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/irrlicht/LICENSE.txt
 
 Name: kineto
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/LICENSE
+Files: pytorch/pytorch/third_party/kineto
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/LICENSE
 
 Name: libnop
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/libnop
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/libnop/LICENSE
+Files: pytorch/pytorch/third_party/tensorpipe/third_party/libnop
+  For details, see the files concatenated below: pytorch/pytorch/third_party/tensorpipe/third_party/libnop/LICENSE
 
 Name: libstemmer
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/libstemmer
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/libstemmer/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/libstemmer
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/libstemmer/LICENSE
 
 Name: libuv
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/libuv
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/libuv/LICENSE
+Files: pytorch/pytorch/third_party/tensorpipe/third_party/libuv
+  For details, see the files concatenated below: pytorch/pytorch/third_party/tensorpipe/third_party/libuv/LICENSE
 
 Name: mimalloc
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/mimalloc
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/mimalloc/LICENSE
+Files: pytorch/pytorch/third_party/mimalloc
+  For details, see the files concatenated below: pytorch/pytorch/third_party/mimalloc/LICENSE
 
 Name: miniz-3.0.2
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/miniz-3.0.2
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/miniz-3.0.2/LICENSE
+Files: pytorch/pytorch/third_party/miniz-3.0.2
+  For details, see the files concatenated below: pytorch/pytorch/third_party/miniz-3.0.2/LICENSE
 
 Name: mkl-dnn
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/mkl-dnn
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/mkl-dnn/LICENSE
+Files: pytorch/pytorch/third_party/ideep/mkl-dnn
+  For details, see the files concatenated below: pytorch/pytorch/third_party/ideep/mkl-dnn/LICENSE
 
 Name: ms-gsl
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/ms-gsl
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/ms-gsl/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/ms-gsl
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/ms-gsl/LICENSE
 
 Name: mx
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/test/quantize/mx,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/test/quantize/mx/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx/LICENSE
+Files: pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/test/quantize/mx,
+     pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/test/quantize/mx/LICENSE,
+     pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx/LICENSE
 
 Name: nccl
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/nccl
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/nccl/LICENSE.txt
+Files: pytorch/pytorch/third_party/nccl
+  For details, see the files concatenated below: pytorch/pytorch/third_party/nccl/LICENSE.txt
 
 Name: onnx
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/onnx
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/onnx/LICENSE
+Files: pytorch/pytorch/third_party/onnx
+  For details, see the files concatenated below: pytorch/pytorch/third_party/onnx/LICENSE
 
 Name: opentelemetry-cpp
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/LICENSE
 
 Name: opentelemetry-proto
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentelemetry-proto
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentelemetry-proto
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/LICENSE
 
 Name: opentracing-cpp
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/LICENSE
 
 Name: pdcurses
 License: Public Domain for core
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pdcurses
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pdcurses/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pdcurses
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pdcurses/LICENSE
 
 Name: pfs
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs/LICENSE
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs/LICENSE
 
 Name: physac
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/physac
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/physac/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/physac
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/physac/LICENSE
 
 Name: pqp
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pqp
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pqp/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pqp
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pqp/LICENSE
 
 Name: prometheus-cpp
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/LICENSE
 
 Name: protobuf
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/LICENSE
+Files: pytorch/pytorch/third_party/protobuf
+  For details, see the files concatenated below: pytorch/pytorch/third_party/protobuf/LICENSE
 
 Name: psimd
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/psimd
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/psimd/LICENSE
+Files: pytorch/pytorch/third_party/psimd
+  For details, see the files concatenated below: pytorch/pytorch/third_party/psimd/LICENSE
 
 Name: pthreadpool
 License: BSD-2-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/pthreadpool
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/pthreadpool/LICENSE
+Files: pytorch/pytorch/third_party/pthreadpool
+  For details, see the files concatenated below: pytorch/pytorch/third_party/pthreadpool/LICENSE
 
 Name: pybind11
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/onnx/third_party/pybind11,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/pybind11,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/pybind11
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/onnx/third_party/pybind11/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/pybind11/LICENSE,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/pybind11/LICENSE
+Files: pytorch/pytorch/third_party/onnx/third_party/pybind11,
+     pytorch/pytorch/third_party/pybind11,
+     pytorch/pytorch/third_party/tensorpipe/third_party/pybind11
+  For details, see the files concatenated below: pytorch/pytorch/third_party/onnx/third_party/pybind11/LICENSE,
+     pytorch/pytorch/third_party/pybind11/LICENSE,
+     pytorch/pytorch/third_party/tensorpipe/third_party/pybind11/LICENSE
 
 Name: python
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cutlass/python,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/cutlass/python,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cutlass/python
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cutlass/python/LICENSE.txt,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/cutlass/python/LICENSE.txt,
-     /Users/runner/work/pytorch/pytorch/pytorch/third_party/cutlass/python/LICENSE.txt
+Files: pytorch/pytorch/third_party/fbgemm/external/cutlass/python,
+     pytorch/pytorch/third_party/flash-attention/csrc/cutlass/python,
+     pytorch/pytorch/third_party/cutlass/python
+  For details, see the files concatenated below: pytorch/pytorch/third_party/fbgemm/external/cutlass/python/LICENSE.txt,
+     pytorch/pytorch/third_party/flash-attention/csrc/cutlass/python/LICENSE.txt,
+     pytorch/pytorch/third_party/cutlass/python/LICENSE.txt
 
 Name: python
 License: Apache-2.0 with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/python
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/python/LICENSE.txt
+Files: pytorch/pytorch/third_party/NVTX/python
+  For details, see the files concatenated below: pytorch/pytorch/third_party/NVTX/python/LICENSE.txt
 
 Name: python-peachpy
 License: BSD-2-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/python-peachpy
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/python-peachpy/LICENSE.rst
+Files: pytorch/pytorch/third_party/python-peachpy
+  For details, see the files concatenated below: pytorch/pytorch/third_party/python-peachpy/LICENSE.rst
 
 Name: sigslot
 License: Public Domain
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/sigslot
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/sigslot/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/sigslot
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/sigslot/LICENSE
 
 Name: sleef
 License: BSL-1.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/sleef
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/sleef/LICENSE.txt
+Files: pytorch/pytorch/third_party/sleef
+  For details, see the files concatenated below: pytorch/pytorch/third_party/sleef/LICENSE.txt
 
 Name: swift
 License: Apache-2.0
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/swift
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/swift/LICENSE
+Files: pytorch/pytorch/third_party/flatbuffers/swift
+  For details, see the files concatenated below: pytorch/pytorch/third_party/flatbuffers/swift/LICENSE
 
 Name: tb_plugin
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/tb_plugin
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/tb_plugin/LICENSE
+Files: pytorch/pytorch/third_party/kineto/tb_plugin
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/tb_plugin/LICENSE
 
 Name: tensorflow-common
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/tensorflow-common
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/tensorflow-common/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/tensorflow-common
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/tensorflow-common/LICENSE.txt
 
 Name: tensorpipe
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/LICENSE.txt
+Files: pytorch/pytorch/third_party/tensorpipe
+  For details, see the files concatenated below: pytorch/pytorch/third_party/tensorpipe/LICENSE.txt
 
 Name: test
 License: MIT with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test/LICENSE
+Files: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test
+  For details, see the files concatenated below: pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test/LICENSE
 
 Name: variant
 License: BSD-3-Clause
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/variant
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/variant/LICENSE
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/variant
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/variant/LICENSE
 
 Name: vcpkg
 License: MIT
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/LICENSE.txt
 
 Name: vulkan
 License: Apache-2.0 with exception
-Files: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/vulkan
-  For details, see the files concatenated below: /Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/vulkan/LICENSE.txt
+Files: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/vulkan
+  For details, see the files concatenated below: pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/vulkan/LICENSE.txt
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/LICENSE
 --------------------------------------------------------------------------------------------------------------------
 Copyright (c) 2022, NVIDIA CORPORATION.  All rights reserved.
 
@@ -13654,7 +13654,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/FP16/LICENSE
+pytorch/pytorch/third_party/FP16/LICENSE
 -------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -13669,7 +13669,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/FXdiv/LICENSE
+pytorch/pytorch/third_party/FXdiv/LICENSE
 --------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -13683,7 +13683,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/NNPACK/LICENSE
+pytorch/pytorch/third_party/NNPACK/LICENSE
 ---------------------------------------------------------------------
 Copyright (c) 2017 Facebook Inc.
 Copyright (c) 2015-2017, Georgia Institute of Technology
@@ -13711,7 +13711,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/LICENSE.txt
+pytorch/pytorch/third_party/NVTX/LICENSE.txt
 -----------------------------------------------------------------------
 ==============================================================================
 NVTX is under the Apache License v2.0 with LLVM Exceptions:
@@ -13938,7 +13938,7 @@ Software.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/VulkanMemoryAllocator/LICENSE.txt
+pytorch/pytorch/third_party/VulkanMemoryAllocator/LICENSE.txt
 ----------------------------------------------------------------------------------------
 Copyright (c) 2017-2025 Advanced Micro Devices, Inc. All rights reserved.
 
@@ -13961,7 +13961,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/XNNPACK/LICENSE
+pytorch/pytorch/third_party/XNNPACK/LICENSE
 ----------------------------------------------------------------------
 BSD License
 
@@ -13996,7 +13996,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/aiter/LICENSE
+pytorch/pytorch/third_party/aiter/LICENSE
 --------------------------------------------------------------------
 Copyright © Advanced Micro Devices, Inc. All rights reserved.
 
@@ -14021,7 +14021,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/benchmark/LICENSE
+pytorch/pytorch/third_party/benchmark/LICENSE
 ------------------------------------------------------------------------
 
                                  Apache License
@@ -14227,7 +14227,7 @@ SOFTWARE.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/benchmark/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/benchmark/LICENSE
 ------------------------------------------------------------------------------------------------------
 
                                  Apache License
@@ -14433,7 +14433,7 @@ SOFTWARE.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/benchmark/LICENSE
+pytorch/pytorch/third_party/protobuf/third_party/benchmark/LICENSE
 ---------------------------------------------------------------------------------------------
 
                                  Apache License
@@ -14639,7 +14639,7 @@ SOFTWARE.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/boost-vcpkg-helpers/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/boost-vcpkg-helpers/LICENSE.txt
 --------------------------------------------------------------------------------------------------------------------------
 Copyright (c) Microsoft Corporation
 
@@ -14666,7 +14666,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/examples/rest/cJSON/LICENSE
 -------------------------------------------------------------------------------------------------------------------------------------------------
 Copyright (c) 2009-2017 Dave Gamble and cJSON contributors
 
@@ -14690,7 +14690,7 @@ THE SOFTWARE.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/catch2/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/catch2/LICENSE.txt
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 Boost Software License - Version 1.0 - August 17th, 2003
 
@@ -14717,7 +14717,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE
+pytorch/pytorch/third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE
 ------------------------------------------------------------------------------------------------
 Copyright (C) 2018 Marat Dukhan
 Copyright (c) 2017-2018 Facebook Inc.
@@ -14747,7 +14747,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/cpuinfo/deps/clog/LICENSE
+pytorch/pytorch/third_party/cpuinfo/deps/clog/LICENSE
 --------------------------------------------------------------------------------
 Copyright (C) 2018 Marat Dukhan
 Copyright (c) 2017-2018 Facebook Inc.
@@ -14777,7 +14777,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama/LICENSE.txt
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/DCGM/testing/python3/libs_3rdparty/colorama/LICENSE.txt
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 Copyright (c) 2010 Jonathan Hartley <tartley@tartley.com>
 
@@ -14814,7 +14814,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/composable_kernel/LICENSE
+pytorch/pytorch/third_party/composable_kernel/LICENSE
 --------------------------------------------------------------------------------
 Copyright (c) 2018-    , Advanced Micro Devices, Inc. (Chao Liu, Jing Zhang)
 Copyright (c) 2019-    , Advanced Micro Devices, Inc. (Letao Qin, Qianfeng Zhang, Liang Huang, Shaojie Wang)
@@ -14846,7 +14846,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/composable_kernel/LICENSE
+pytorch/pytorch/third_party/fbgemm/external/composable_kernel/LICENSE
 ------------------------------------------------------------------------------------------------
 Copyright (c) 2018-    , Advanced Micro Devices, Inc. (Chao Liu, Jing Zhang)
 Copyright (c) 2019-    , Advanced Micro Devices, Inc. (Letao Qin, Qianfeng Zhang, Liang Huang, Shaojie Wang)
@@ -14878,7 +14878,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/aiter/3rdparty/composable_kernel/LICENSE
+pytorch/pytorch/third_party/aiter/3rdparty/composable_kernel/LICENSE
 -----------------------------------------------------------------------------------------------
 Copyright (c) 2018-    , Advanced Micro Devices, Inc. (Chao Liu, Jing Zhang)
 Copyright (c) 2019-    , Advanced Micro Devices, Inc. (Letao Qin, Qianfeng Zhang, Liang Huang, Shaojie Wang)
@@ -14910,7 +14910,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/composable_kernel/LICENSE
+pytorch/pytorch/third_party/flash-attention/csrc/composable_kernel/LICENSE
 -----------------------------------------------------------------------------------------------------
 Copyright (c) 2018-    , Advanced Micro Devices, Inc. (Chao Liu, Jing Zhang)
 Copyright (c) 2019-    , Advanced Micro Devices, Inc. (Letao Qin, Qianfeng Zhang, Liang Huang, Shaojie Wang)
@@ -14942,7 +14942,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/cpp-httplib/LICENSE
+pytorch/pytorch/third_party/cpp-httplib/LICENSE
 --------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -14968,7 +14968,7 @@ SOFTWARE.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/third_party/cpplint/LICENSE
 ----------------------------------------------------------------------------------------------------------------------------------------
 cpplint.py and its corresponding unit tests are Copyright (C) 2009 Google Inc.
 
@@ -14999,7 +14999,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/LICENSE
 -------------------------------------------------------------------------------------------------------------------
 This license applies to everything except the contents of the "test"
 directory and its subdirectories.
@@ -15027,7 +15027,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cpuinfo/LICENSE
+pytorch/pytorch/third_party/fbgemm/external/cpuinfo/LICENSE
 --------------------------------------------------------------------------------------
 Copyright (c) 2019 Google LLC
 Copyright (c) 2017-2018 Facebook Inc.
@@ -15058,7 +15058,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/cpuinfo/LICENSE
+pytorch/pytorch/third_party/cpuinfo/LICENSE
 ----------------------------------------------------------------------
 Copyright (c) 2019 Google LLC
 Copyright (c) 2017-2018 Facebook Inc.
@@ -15089,7 +15089,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/cudnn_frontend/LICENSE.txt
+pytorch/pytorch/third_party/cudnn_frontend/LICENSE.txt
 ---------------------------------------------------------------------------------
 /*
  * Copyright (c) 2020, NVIDIA CORPORATION. All rights reserved.
@@ -15114,7 +15114,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */ 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cutlass/LICENSE.txt
+pytorch/pytorch/third_party/fbgemm/external/cutlass/LICENSE.txt
 ------------------------------------------------------------------------------------------
 Copyright (c) 2017 - 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 SPDX-License-Identifier: BSD-3-Clause
@@ -15152,7 +15152,7 @@ Certain files within this repository are subject to separate licensing terms:
   for the full terms.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/cutlass/LICENSE.txt
+pytorch/pytorch/third_party/flash-attention/csrc/cutlass/LICENSE.txt
 -----------------------------------------------------------------------------------------------
 Copyright (c) 2017 - 2024 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 SPDX-License-Identifier: BSD-3-Clause
@@ -15183,7 +15183,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/cutlass/LICENSE.txt
+pytorch/pytorch/third_party/cutlass/LICENSE.txt
 --------------------------------------------------------------------------
 Copyright (c) 2017 - 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 SPDX-License-Identifier: BSD-3-Clause
@@ -15221,7 +15221,7 @@ Certain files within this repository are subject to separate licensing terms:
   for the full terms.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/dart/LICENSE
+pytorch/pytorch/third_party/flatbuffers/dart/LICENSE
 -------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -15426,7 +15426,7 @@ Certain files within this repository are subject to separate licensing terms:
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/docs/LICENSE.txt
+pytorch/pytorch/third_party/NVTX/docs/LICENSE.txt
 ----------------------------------------------------------------------------
 ==============================================================================
 NVTX is under the Apache License v2.0 with LLVM Exceptions:
@@ -15653,7 +15653,7 @@ Software.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest/LICENSE.txt
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/json/test/thirdparty/doctest/LICENSE.txt
 ------------------------------------------------------------------------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -15678,7 +15678,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.5.2/LICENSE.txt
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 ===============
 Duktape license
@@ -15707,7 +15707,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/civetweb/src/third_party/duktape-1.8.0/LICENSE.txt
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
 ===============
 Duktape license
@@ -15736,7 +15736,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/LICENSE
 ---------------------------------------------------------------------------------------------------
 MIT License
 
@@ -15761,7 +15761,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/exporters/etw/include/opentelemetry/exporters/etw/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/exporters/etw/include/opentelemetry/exporters/etw/LICENSE
 ----------------------------------------------------------------------------------------------------------------------------------
 TraceLogging Dynamic for Windows
 
@@ -15788,7 +15788,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/expected/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/expected/LICENSE
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -15815,7 +15815,7 @@ SOFTWARE.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/LICENSE
+pytorch/pytorch/third_party/fbgemm/LICENSE
 ---------------------------------------------------------------------
 BSD License
 
@@ -15849,7 +15849,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/ffnvcodec/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/ffnvcodec/LICENSE.txt
 ----------------------------------------------------------------------------------------------------------------
 GNU LESSER GENERAL PUBLIC LICENSE
 Version 2.1, February 1999
@@ -16021,7 +16021,7 @@ signature of Ty Coon, 1 April 1990
 Ty Coon, President of Vice
 That's all there is to it!
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/LICENSE
+pytorch/pytorch/third_party/flash-attention/LICENSE
 ------------------------------------------------------------------------------
 BSD 3-Clause License
 
@@ -16054,7 +16054,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/LICENSE
+pytorch/pytorch/third_party/flatbuffers/LICENSE
 --------------------------------------------------------------------------
 
                                  Apache License
@@ -16260,7 +16260,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fmt/LICENSE
+pytorch/pytorch/third_party/fmt/LICENSE
 ------------------------------------------------------------------
 Copyright (c) 2012 - present, Victor Zverovich and {fmt} contributors
 
@@ -16291,7 +16291,7 @@ source code, you may redistribute such embedded portions in such object form
 without including the above copyright and permission notices.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/fmt/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/fmt/LICENSE
 -----------------------------------------------------------------------------------------------
 Copyright (c) 2012 - present, Victor Zverovich and {fmt} contributors
 
@@ -16322,7 +16322,7 @@ source code, you may redistribute such embedded portions in such object form
 without including the above copyright and permission notices.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt/LICENSE.rst
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/fmt/LICENSE.rst
 -----------------------------------------------------------------------------------------------------------------------
 Copyright (c) 2012 - present, Victor Zverovich
 
@@ -16353,7 +16353,7 @@ source code, you may redistribute such embedded portions in such object form
 without including the above copyright and permission notices.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/gemmlowp/gemmlowp/LICENSE
+pytorch/pytorch/third_party/gemmlowp/gemmlowp/LICENSE
 --------------------------------------------------------------------------------
 
                                  Apache License
@@ -16559,7 +16559,7 @@ without including the above copyright and permission notices.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator/LICENSE
 -----------------------------------------------------------------------------------------------------------------------------
 
                                  Apache License
@@ -16766,7 +16766,7 @@ without including the above copyright and permission notices.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/scripts/generator/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/scripts/generator/LICENSE
 -----------------------------------------------------------------------------------------------------------------------------------
 
                                  Apache License
@@ -16973,7 +16973,7 @@ without including the above copyright and permission notices.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/googlemock/scripts/generator/LICENSE
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
 
                                  Apache License
@@ -17180,7 +17180,7 @@ without including the above copyright and permission notices.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/scripts/generator/LICENSE
+pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/scripts/generator/LICENSE
 ---------------------------------------------------------------------------------------------------------------------------
 
                                  Apache License
@@ -17387,7 +17387,7 @@ without including the above copyright and permission notices.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/gettimeofday/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/gettimeofday/LICENSE
 ---------------------------------------------------------------------------------------------------------------
 /*
  * Copied from PostgreSQL source:
@@ -17424,7 +17424,7 @@ without including the above copyright and permission notices.
  */
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/gloo/LICENSE
+pytorch/pytorch/third_party/gloo/LICENSE
 -------------------------------------------------------------------
 BSD License
 
@@ -17458,7 +17458,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googlemock/LICENSE
 -----------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17490,7 +17490,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googlemock/LICENSE
 -----------------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17522,7 +17522,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/LICENSE
+pytorch/pytorch/third_party/protobuf/third_party/googletest/googlemock/LICENSE
 ---------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17554,7 +17554,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/googletest/LICENSE
 ------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17586,7 +17586,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googletest/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/googletest/googletest/LICENSE
 -----------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17618,7 +17618,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/googletest/LICENSE
+pytorch/pytorch/third_party/fbgemm/external/googletest/LICENSE
 -----------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17650,7 +17650,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/googletest/LICENSE
 --------------------------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17682,7 +17682,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/LICENSE
 ------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17714,7 +17714,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googletest/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/googletest/googletest/LICENSE
 -----------------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17746,7 +17746,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/googletest/LICENSE
+pytorch/pytorch/third_party/googletest/LICENSE
 -------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17778,7 +17778,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/3rdparty/googletest/LICENSE
 -------------------------------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17810,7 +17810,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/googletest/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/googletest/LICENSE
 -------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17842,7 +17842,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/LICENSE
+pytorch/pytorch/third_party/protobuf/third_party/googletest/LICENSE
 ----------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17874,7 +17874,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/third_party/googletest/googletest/LICENSE
+pytorch/pytorch/third_party/protobuf/third_party/googletest/googletest/LICENSE
 ---------------------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17906,7 +17906,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/mkl-dnn/tests/gtests/gtest/LICENSE
+pytorch/pytorch/third_party/ideep/mkl-dnn/tests/gtests/gtest/LICENSE
 -----------------------------------------------------------------------------------------------
 Copyright 2008, Google Inc.
 All rights reserved.
@@ -17938,7 +17938,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/hipify_torch/LICENSE.txt
+pytorch/pytorch/third_party/fbgemm/external/hipify_torch/LICENSE.txt
 -----------------------------------------------------------------------------------------------
 MIT License
 
@@ -17963,7 +17963,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/experimental/hstu/LICENSE
+pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/experimental/hstu/LICENSE
 --------------------------------------------------------------------------------------------------
 BSD 3-Clause License
 
@@ -18007,7 +18007,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  * its affiliates is strictly prohibited.
  */
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/hungarian/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/hungarian/LICENSE.txt
 ----------------------------------------------------------------------------------------------------------------
 /********************************************************************
  ********************************************************************
@@ -18035,7 +18035,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  ********************************************************************/
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/LICENSE
+pytorch/pytorch/third_party/ideep/LICENSE
 --------------------------------------------------------------------
 Copyright (c) 2018 Intel Corporation.
 
@@ -18058,7 +18058,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/irrlicht/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/irrlicht/LICENSE.txt
 ---------------------------------------------------------------------------------------------------------------
 The Irrlicht Engine License
 ===========================
@@ -18081,7 +18081,7 @@ freely, subject to the following restrictions:
    misrepresented as being the original software.
 3. This notice may not be removed or altered from any source distribution.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/LICENSE
+pytorch/pytorch/third_party/kineto/LICENSE
 ---------------------------------------------------------------------
 BSD License
 
@@ -18118,7 +18118,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/libnop/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/libnop/LICENSE
 --------------------------------------------------------------------------------------------
 Copyright 2017 The Native Object Protocols Authors
 
@@ -18135,7 +18135,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/libstemmer/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/libstemmer/LICENSE
 -------------------------------------------------------------------------------------------------------------
 Snowball - License
 Except where explicitly noted, all the software given out on this Snowball site is covered by the 3-clause BSD License:
@@ -18158,7 +18158,7 @@ Essentially, all this means is that you can do what you like with the code, exce
 We have not bothered to insert the licensing arrangement into the text of the Snowball software.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/libuv/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/libuv/LICENSE
 -------------------------------------------------------------------------------------------
 Copyright (c) 2015-present libuv project contributors.
 
@@ -18181,7 +18181,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/mimalloc/LICENSE
+pytorch/pytorch/third_party/mimalloc/LICENSE
 -----------------------------------------------------------------------
 MIT License
 
@@ -18206,7 +18206,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/miniz-3.0.2/LICENSE
+pytorch/pytorch/third_party/miniz-3.0.2/LICENSE
 --------------------------------------------------------------------------
 Copyright 2013-2014 RAD Game Tools and Valve Software
 Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
@@ -18232,7 +18232,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/ideep/mkl-dnn/LICENSE
+pytorch/pytorch/third_party/ideep/mkl-dnn/LICENSE
 ----------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -18443,7 +18443,7 @@ THE SOFTWARE.
    "THIRD-PARTY-PROGRAMS" file.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/ms-gsl/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/ms-gsl/LICENSE
 ---------------------------------------------------------------------------------------------------
 Copyright (c) 2015 Microsoft Corporation. All rights reserved. 
  
@@ -18468,7 +18468,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE. 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/test/quantize/mx/LICENSE
+pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/test/quantize/mx/LICENSE
 -------------------------------------------------------------------------------------------------
     MIT License
 
@@ -18493,7 +18493,7 @@ THE SOFTWARE.
     SOFTWARE
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx/LICENSE
+pytorch/pytorch/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx/LICENSE
 ----------------------------------------------------------------------------------------------------
     MIT License
 
@@ -18518,7 +18518,7 @@ THE SOFTWARE.
     SOFTWARE
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/nccl/LICENSE.txt
+pytorch/pytorch/third_party/nccl/LICENSE.txt
 -----------------------------------------------------------------------
 
  Copyright (c) 2015-2020, NVIDIA CORPORATION. All rights reserved.
@@ -18561,7 +18561,7 @@ See:
 for more information and license details.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/onnx/LICENSE
+pytorch/pytorch/third_party/onnx/LICENSE
 -------------------------------------------------------------------
 
                                  Apache License
@@ -18767,7 +18767,7 @@ for more information and license details.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/LICENSE
 --------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -18972,7 +18972,7 @@ for more information and license details.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentelemetry-proto/LICENSE
 ----------------------------------------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -19177,7 +19177,7 @@ for more information and license details.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/LICENSE
 ------------------------------------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -19381,7 +19381,7 @@ for more information and license details.
    See the License for the specific language governing permissions and
    limitations under the License.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pdcurses/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pdcurses/LICENSE
 -----------------------------------------------------------------------------------------------------------
 The core package is in the public domain, but small portions of PDCurses are subject to copyright under various licenses.
 
@@ -19391,7 +19391,7 @@ If you use PDCurses in an application, an acknowledgement would be appreciated, 
 
 This software is provided AS IS with NO WARRANTY whatsoever.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/pfs/LICENSE
 -------------------------------------------------------------------------------------------------------------------
                                  Apache License
                            Version 2.0, January 2004
@@ -19585,7 +19585,7 @@ This software is provided AS IS with NO WARRANTY whatsoever.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/physac/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/physac/LICENSE
 ---------------------------------------------------------------------------------------------------------
 MIT License
 
@@ -19609,7 +19609,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pqp/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/pqp/LICENSE
 ------------------------------------------------------------------------------------------------------
 Copyright 1999 University of North Carolina at Chapel Hill.
 All rights reserved.
@@ -19644,7 +19644,7 @@ Phone:               (919) 962-1749
 
 Email:               geom@cs.unc.edu
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/prometheus-cpp/LICENSE
 -----------------------------------------------------------------------------------------------------------
 MIT License
 
@@ -19673,7 +19673,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/protobuf/LICENSE
+pytorch/pytorch/third_party/protobuf/LICENSE
 -----------------------------------------------------------------------
 Copyright 2008 Google Inc.  All rights reserved.
 
@@ -19709,7 +19709,7 @@ standalone and requires a support library to be linked with it.  This
 support library is itself covered by the above license.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/psimd/LICENSE
+pytorch/pytorch/third_party/psimd/LICENSE
 --------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -19724,7 +19724,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/pthreadpool/LICENSE
+pytorch/pytorch/third_party/pthreadpool/LICENSE
 --------------------------------------------------------------------------
 Copyright 2019 Google LLC
 Copyright (c) 2017 Facebook Inc.
@@ -19754,7 +19754,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/onnx/third_party/pybind11/LICENSE
+pytorch/pytorch/third_party/onnx/third_party/pybind11/LICENSE
 ----------------------------------------------------------------------------------------
 Copyright (c) 2016 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved.
 
@@ -19787,7 +19787,7 @@ Please also refer to the file .github/CONTRIBUTING.md, which clarifies licensing
 external contributions to this project including patches, pull requests, etc.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/pybind11/LICENSE
+pytorch/pytorch/third_party/pybind11/LICENSE
 -----------------------------------------------------------------------
 Copyright (c) 2016 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved.
 
@@ -19820,7 +19820,7 @@ Please also refer to the file .github/CONTRIBUTING.md, which clarifies licensing
 external contributions to this project including patches, pull requests, etc.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/third_party/pybind11/LICENSE
+pytorch/pytorch/third_party/tensorpipe/third_party/pybind11/LICENSE
 ----------------------------------------------------------------------------------------------
 Copyright (c) 2016 Wenzel Jakob <wenzel.jakob@epfl.ch>, All rights reserved.
 
@@ -19853,7 +19853,7 @@ Please also refer to the file CONTRIBUTING.md, which clarifies licensing of
 external contributions to this project including patches, pull requests, etc.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/fbgemm/external/cutlass/python/LICENSE.txt
+pytorch/pytorch/third_party/fbgemm/external/cutlass/python/LICENSE.txt
 -------------------------------------------------------------------------------------------------
 Copyright (c) 2017 - 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 SPDX-License-Identifier: BSD-3-Clause
@@ -19884,7 +19884,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flash-attention/csrc/cutlass/python/LICENSE.txt
+pytorch/pytorch/third_party/flash-attention/csrc/cutlass/python/LICENSE.txt
 ------------------------------------------------------------------------------------------------------
 Copyright (c) 2017 - 2024 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 SPDX-License-Identifier: BSD-3-Clause
@@ -19915,7 +19915,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/cutlass/python/LICENSE.txt
+pytorch/pytorch/third_party/cutlass/python/LICENSE.txt
 ---------------------------------------------------------------------------------
 Copyright (c) 2017 - 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 SPDX-License-Identifier: BSD-3-Clause
@@ -19946,7 +19946,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/NVTX/python/LICENSE.txt
+pytorch/pytorch/third_party/NVTX/python/LICENSE.txt
 ------------------------------------------------------------------------------
 ==============================================================================
 NVTX is under the Apache License v2.0 with LLVM Exceptions:
@@ -20173,7 +20173,7 @@ Software.
 
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/python-peachpy/LICENSE.rst
+pytorch/pytorch/third_party/python-peachpy/LICENSE.rst
 ---------------------------------------------------------------------------------
 ==============================
 PeachPy license (2-clause BSD)
@@ -20192,7 +20192,7 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/sigslot/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/sigslot/LICENSE
 ----------------------------------------------------------------------------------------------------------
 License
 The sigslot library has been placed in the public domain. This means that you are free to use it however you like.
@@ -20203,7 +20203,7 @@ If you screw up, it's your fault.
 
 If the library screws up, you got it for free, so you should have tested it better - it's still your responsibility.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/sleef/LICENSE.txt
+pytorch/pytorch/third_party/sleef/LICENSE.txt
 ------------------------------------------------------------------------
 Boost Software License - Version 1.0 - August 17th, 2003
 
@@ -20230,7 +20230,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/flatbuffers/swift/LICENSE
+pytorch/pytorch/third_party/flatbuffers/swift/LICENSE
 --------------------------------------------------------------------------------
 
                                  Apache License
@@ -20436,7 +20436,7 @@ DEALINGS IN THE SOFTWARE.
    limitations under the License.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/tb_plugin/LICENSE
+pytorch/pytorch/third_party/kineto/tb_plugin/LICENSE
 -------------------------------------------------------------------------------
 BSD License
 
@@ -20473,7 +20473,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/tensorflow-common/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/tensorflow-common/LICENSE.txt
 ------------------------------------------------------------------------------------------------------------------------
 Copyright (c) Microsoft Corporation
 
@@ -20500,7 +20500,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/tensorpipe/LICENSE.txt
+pytorch/pytorch/third_party/tensorpipe/LICENSE.txt
 -----------------------------------------------------------------------------
 BSD License
 
@@ -20534,7 +20534,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test/LICENSE
+pytorch/pytorch/third_party/kineto/libkineto/third_party/dynolog/third_party/cpr/test/LICENSE
 ------------------------------------------------------------------------------------------------------------------------
 This license applies to everything inside this directory and all
 subdirectories.
@@ -21214,7 +21214,7 @@ the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <https://www.gnu.org/licenses/why-not-lgpl.html>.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/variant/LICENSE
+pytorch/pytorch/third_party/opentelemetry-cpp/third_party/opentracing-cpp/3rd_party/include/opentracing/variant/LICENSE
 --------------------------------------------------------------------------------------------------------------------------------------------------
 Copyright (c) MapBox
 All rights reserved.
@@ -21242,7 +21242,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/LICENSE.txt
 ------------------------------------------------------------------------------------------------
 MIT License
 
@@ -21266,7 +21266,7 @@ CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFT
 OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-/Users/runner/work/pytorch/pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/vulkan/LICENSE.txt
+pytorch/pytorch/third_party/opentelemetry-cpp/tools/vcpkg/ports/vulkan/LICENSE.txt
 -------------------------------------------------------------------------------------------------------------
 /*
 *
@@ -21999,7 +21999,7 @@ If the Library as you received it specifies that a proxy can decide whether futu
 torchvision
 0.24.1
 BSD
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/torchvision-0.24.1.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/torchvision-0.24.1.dist-info/LICENSE
 BSD 3-Clause License
 
 Copyright (c) Soumith Chintala 2016, 
@@ -22034,7 +22034,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 tqdm
 4.67.1
 MIT License; Mozilla Public License 2.0 (MPL 2.0)
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tqdm-4.67.1.dist-info/LICENCE
+.venv/lib/python3.13/site-packages/tqdm-4.67.1.dist-info/LICENCE
 `tqdm` is a product of collaborative work.
 Unless otherwise stated, all authors (see commit logs) retain copyright
 for their respective work, and release the work under the MIT licence
@@ -22089,7 +22089,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 transformers
 4.57.3
 Apache Software License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/transformers-4.57.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/transformers-4.57.3.dist-info/licenses/LICENSE
 Copyright 2018- The Hugging Face team. All rights reserved.
 
                                  Apache License
@@ -22298,7 +22298,7 @@ Copyright 2018- The Hugging Face team. All rights reserved.
 tree-sitter
 0.25.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tree_sitter-0.25.2.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/tree_sitter-0.25.2.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2019 Max Brunsfeld, GitHub
@@ -22325,7 +22325,7 @@ SOFTWARE.
 tree-sitter-c
 0.24.1
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tree_sitter_c-0.24.1.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/tree_sitter_c-0.24.1.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2014 Max Brunsfeld
@@ -22352,7 +22352,7 @@ SOFTWARE.
 tree-sitter-java
 0.23.5
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tree_sitter_java-0.23.5.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/tree_sitter_java-0.23.5.dist-info/LICENSE
 MIT License
 
 Copyright (c) 2017 Ayman Nadeem
@@ -22379,7 +22379,7 @@ SOFTWARE.
 tree-sitter-javascript
 0.25.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tree_sitter_javascript-0.25.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/tree_sitter_javascript-0.25.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2014 Max Brunsfeld
@@ -22406,7 +22406,7 @@ SOFTWARE.
 tree-sitter-python
 0.25.0
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tree_sitter_python-0.25.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/tree_sitter_python-0.25.0.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2016 Max Brunsfeld
@@ -22433,7 +22433,7 @@ SOFTWARE.
 tree-sitter-typescript
 0.23.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tree_sitter_typescript-0.23.2.dist-info/LICENSE
+.venv/lib/python3.13/site-packages/tree_sitter_typescript-0.23.2.dist-info/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2017 Max Brunsfeld
@@ -22460,7 +22460,7 @@ SOFTWARE.
 typer
 0.19.2
 MIT License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/typer-0.19.2.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/typer-0.19.2.dist-info/licenses/LICENSE
 The MIT License (MIT)
 
 Copyright (c) 2019 Sebastián Ramírez
@@ -22487,7 +22487,7 @@ THE SOFTWARE.
 typing-inspection
 0.4.2
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/typing_inspection-0.4.2.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/typing_inspection-0.4.2.dist-info/licenses/LICENSE
 MIT License
 
 Copyright (c) Pydantic Services Inc. 2025 to present
@@ -22514,7 +22514,7 @@ SOFTWARE.
 typing_extensions
 4.15.0
 PSF-2.0
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/typing_extensions-4.15.0.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/typing_extensions-4.15.0.dist-info/licenses/LICENSE
 A. HISTORY OF THE SOFTWARE
 ==========================
 
@@ -22799,7 +22799,7 @@ PERFORMANCE OF THIS SOFTWARE.
 tzdata
 2025.3
 Apache-2.0
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/tzdata-2025.3.dist-info/licenses/LICENSE
+.venv/lib/python3.13/site-packages/tzdata-2025.3.dist-info/licenses/LICENSE
 Apache Software License 2.0
 
 Copyright (c) 2020, Paul Ganssle (Google)
@@ -22820,7 +22820,7 @@ limitations under the License.
 urllib3
 2.6.2
 MIT
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/urllib3-2.6.2.dist-info/licenses/LICENSE.txt
+.venv/lib/python3.13/site-packages/urllib3-2.6.2.dist-info/licenses/LICENSE.txt
 MIT License
 
 Copyright (c) 2008-2020 Andrey Petrov and contributors.
@@ -22847,7 +22847,7 @@ SOFTWARE.
 xlsxwriter
 3.2.9
 BSD License
-/Users/benedict/Workspace/opendataloader/opendataloader-bench/.venv/lib/python3.13/site-packages/xlsxwriter-3.2.9.dist-info/LICENSE.txt
+.venv/lib/python3.13/site-packages/xlsxwriter-3.2.9.dist-info/LICENSE.txt
 BSD 2-Clause License
 
 Copyright (c) 2013-2025, John McNamara <jmcnamara@cpan.org>
