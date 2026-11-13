@@ -149,12 +149,18 @@ Want to run this benchmark yourself or add a new engine? Follow the steps below.
 
 - Python 3.13 or higher
 - Git LFS (for PDF files)
+- A sibling Chowder source checkout named `chowder`, including for base dependency resolution.
+  uv reads the configured optional source while resolving this project even when the Chowder extra
+  is not selected. Installing base dependencies does not install Chowder or build its native engine.
 
 ### Installation
 
-1. **Clone and set up Git LFS**:
+1. **Clone both repositories into a new workspace before the first sync**:
    ```sh
-   git clone https://github.com/chowderai/opendataloader-bench
+   mkdir chowder-benchmark
+   cd chowder-benchmark
+   git clone https://github.com/chowderai/chowder.git chowder
+   git clone https://github.com/chowderai/opendataloader-bench.git opendataloader-bench
    cd opendataloader-bench
    git lfs install
    git lfs pull
@@ -190,7 +196,8 @@ workspace/
   opendataloader-bench/
 ```
 
-The `chowder` optional extra uses an editable `../chowder` source. Follow the Chowder
+The installation steps above establish the editable `../chowder` source before the first sync.
+The `chowder` extra installs that source; base-only resolution still requires its checkout. Follow the Chowder
 README's native build prerequisites before installing this extra. Checkout folder names
 may differ for this benchmark; the sibling engine folder must be named `chowder`.
 
@@ -278,7 +285,7 @@ uv run src/pdf_parser.py --engine opendataloader --doc-id 01030000000001
 
 ```sh
 # After following the installation steps above:
-uv sync --dev
+uv sync --extra dev
 ```
 
 This installs development dependencies including pytest.
@@ -286,7 +293,7 @@ This installs development dependencies including pytest.
 ### Running Tests
 
 ```sh
-uv run pytest
+uv run --extra dev pytest
 ```
 
 ### Interpreting `evaluation.json`
@@ -297,6 +304,23 @@ Each engine produces an `evaluation.json` with:
 - **`metrics.score`**: Mean scores (`overall_mean`, `nid_mean`, `teds_mean`, `mhs_mean`, etc.)
 - **`metrics.*_count`**: Number of documents eligible for each metric.
 - **`documents`**: Per-document scores and availability flags.
+
+### Refreshing third-party notices
+
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) describes the exact selected Chowder run
+environment. It distinguishes that snapshot from the lockfile's optional-engine dependency graph.
+[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) collects its installed license/notice files
+and retains the inherited upstream collection in a labeled historical section.
+
+To regenerate it, use the interpreter from the selected run recorded in
+`prediction/chowder/provenance.json`:
+
+```sh
+./scripts/generate-licenses.sh /path/to/measured-environment/bin/python
+```
+
+The generator checks installed distribution names and versions before writing either notice file.
+It does not install packages, resolve dependencies or download models.
 
 ## 6. References
 

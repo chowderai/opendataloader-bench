@@ -3,3 +3,5 @@ prediction/chowder/** -text
 # Preserve extracted Markdown whitespace and CSV line endings from the measured run.
 prediction/chowder/markdown/*.md -whitespace
 prediction/chowder/evaluation.csv -whitespace
+# Collected third-party legal texts retain their original whitespace.
+THIRD_PARTY_LICENSES.txt -text -whitespace
