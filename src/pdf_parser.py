@@ -12,6 +12,7 @@ The script can be executed directly. By default, it processes all PDFs in the
 import argparse
 import json
 import logging
+import platform
 from pathlib import Path
 import time
 from typing import List, Optional
@@ -69,7 +70,12 @@ def process_markdown(
     total_elapsed = end_time - start_time
 
     elapsed_per_doc = total_elapsed / document_count if document_count > 0 else 0
-    processor = cpuinfo.get_cpu_info()["brand_raw"]
+    processor = (
+        cpuinfo.get_cpu_info().get("brand_raw")
+        or platform.processor()
+        or platform.machine()
+        or "unknown"
+    )
     summary_data = {
         "engine_name": engine_name,
         "engine_version": engine_version,
