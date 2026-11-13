@@ -1,0 +1,9 @@
+{
+    "engine_name": "chowder",
+    "engine_version": "0.0.1",
+    "processor": "Apple M2 Pro",
+    "document_count": 200,
+    "total_elapsed": 141.2278470993042,
+    "elapsed_per_doc": 0.706139235496521,
+    "date": "2026-11-13"
+}

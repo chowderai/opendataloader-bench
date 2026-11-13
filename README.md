@@ -4,8 +4,9 @@ Chowder's maintained variant of [OpenDataLoader's benchmark](https://github.com/
 
 This variant adds a Chowder PDF adapter, engine registration, and optional dependency setup.
 The evaluator, corpus, reference Markdown, and other-engine integrations come from upstream.
-The comparison results below are retained from upstream; they do not include a qualified
-Chowder result. See [Running Chowder](#running-chowder) for the integration and its failure contract.
+The results below combine a verified Chowder CPU run with inherited upstream measurements.
+See [Measurement context](#measurement-context) for provenance and [Running Chowder](#running-chowder)
+for the integration and its failure contract.
 
 ## 1. About the Project
 
@@ -24,22 +25,53 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 ### Quality Comparison
 
-| Engine                      | Overall   | Reading Order | Table     | Heading   | Speed (s/page) | License     |
-|-----------------------------|-----------|---------------|-----------|-----------|----------------|-------------|
-| **opendataloader [hybrid]** | **0.907** | **0.934**     | **0.928** | 0.821     | 0.463          | Apache-2.0  |
-| nutrient                    | 0.885     | 0.925         | 0.708     | 0.819     | **0.008**      | Commercial  |
-| docling                     | 0.882     | 0.898         | 0.887     | **0.824** | 0.762          | MIT         |
-| marker                      | 0.861     | 0.890         | 0.808     | 0.796     | 53.932         | GPL-3.0     |
-| unstructured [hi_res]       | 0.841     | 0.904         | 0.588     | 0.749     | 3.008          | Apache-2.0  |
-| edgeparse                   | 0.837     | 0.894         | 0.717     | 0.706     | 0.036          | Apache-2.0  |
-| opendataloader              | 0.831     | 0.902         | 0.489     | 0.739     | 0.015          | Apache-2.0  |
-| mineru                      | 0.831     | 0.857         | 0.873     | 0.743     | 5.962          | AGPL-3.0    |
-| pymupdf4llm                 | 0.732     | 0.885         | 0.401     | 0.412     | 0.091          | AGPL-3.0    |
-| unstructured                | 0.686     | 0.882         | 0.000     | 0.388     | 0.077          | Apache-2.0  |
-| markitdown                  | 0.589     | 0.844         | 0.273     | 0.000     | 0.114          | MIT         |
-| liteparse                   | 0.576     | 0.866         | 0.000     | 0.000     | 1.061          | Apache-2.0  |
+| Engine | Overall | Reading Order | Table | Heading | Recorded time (s/page) | License |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| **chowder** | **0.937** | **0.958** | **0.942** | **0.880** | 0.706 | Apache-2.0 |
+| opendataloader-hybrid | 0.907 | 0.934 | 0.928 | 0.821 | 0.463 | Apache-2.0 |
+| nutrient | 0.885 | 0.925 | 0.708 | 0.819 | 0.008 | Commercial |
+| docling | 0.882 | 0.898 | 0.887 | 0.824 | 0.762 | MIT |
+| marker | 0.861 | 0.890 | 0.808 | 0.796 | 53.932 | GPL-3.0 |
+| unstructured-hires | 0.841 | 0.904 | 0.588 | 0.749 | 3.008 | Apache-2.0 |
+| edgeparse | 0.837 | 0.894 | 0.717 | 0.706 | 0.036 | Apache-2.0 |
+| opendataloader | 0.831 | 0.902 | 0.489 | 0.739 | 0.015 | Apache-2.0 |
+| mineru | 0.831 | 0.857 | 0.873 | 0.743 | 5.962 | AGPL-3.0 |
+| pymupdf4llm | 0.732 | 0.885 | 0.401 | 0.412 | 0.091 | AGPL-3.0 |
+| unstructured | 0.686 | 0.882 | 0.000 | 0.388 | 0.077 | Apache-2.0 |
+| markitdown | 0.589 | 0.844 | 0.273 | 0.000 | 0.114 | MIT |
+| liteparse | 0.576 | 0.866 | 0.000 | 0.000 | 1.061 | Apache-2.0 |
 
-> Scores are normalized to [0, 1]. Higher is better for accuracy metrics; lower is better for speed. **Bold** indicates best performance.
+> Scores are normalized to [0, 1]; higher is better. Bold scores mark the highest recorded
+> value in each quality column. Recorded times come from different hardware/settings and
+> are not a controlled cross-engine speed comparison.
+
+### Measurement context
+
+**Chowder:** 2026-11-13, Mac Mini / Apple M2 Pro, CPU (`CHOWDER_ACCEL=cpu`), Python 3.13.5,
+PDFium 5.13.0 and ONNX Runtime 1.31.1. The optimized macOS wheel was built from engine revision
+`b321e993c7755d80074786fd3d9db31e694eb7f6`; benchmark source revision
+`69dbe83706516c77c6dcee08cabcb030d892857a` produced the selected outputs.
+
+All 200 one-page PDFs produced complete Markdown and evaluation records with no missing
+predictions. Exact scores are overall **0.937262**, reading order **0.957620**, table structure
+**0.941990**, and headings **0.880486**. Eligible counts are 200 for reading order, 42 for tables,
+and 107 for headings. All four Chowder CI quality floors passed.
+
+Parsing took **141.228 seconds**, or **0.706 seconds/page**. This single run includes model/session
+initialization, uses cached verified model files, and bypasses SQL's durable parse-result cache.
+It does not measure anonymous cold downloads. The full wrapper and evaluation took 144.976 seconds.
+
+**Other engines:** results and timings are retained unchanged from
+[upstream](https://github.com/opendataloader-project/opendataloader-bench/tree/7af1d8f4d0c09f51ea1a5c6ba5f66e993286d109).
+They were not rerun for this Chowder measurement. Each engine's `evaluation.json` and `summary.json`
+retain its original metadata. The table and charts show recorded measurements across separate runs;
+CPU/GPU choices, versions, dates and hardware differ.
+
+[Chowder provenance](prediction/chowder/provenance.json) records the wheel hash, corpus hashes,
+model identities, runtime configuration and installed dependency versions.
+[Output hashes](prediction/chowder/output-manifest.json) identify the exact verified 200 Markdown
+files and evaluation/summary payloads. The manifest covers those 203 measurement payloads;
+provenance and the manifest itself are supplemental records.
 
 ### Visual Comparison
 
@@ -49,6 +81,7 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 Detailed JSON outputs live alongside each engine and capture the exact metric values:
 
+- [prediction/chowder/evaluation.json](prediction/chowder/evaluation.json)
 - [prediction/opendataloader/evaluation.json](prediction/opendataloader/evaluation.json)
 - [prediction/opendataloader-hybrid/evaluation.json](prediction/opendataloader-hybrid/evaluation.json)
 - [prediction/docling/evaluation.json](prediction/docling/evaluation.json)
@@ -179,8 +212,8 @@ and the runner exits nonzero before evaluation or chart generation. Selected sta
 outputs are removed before parsing so a failed run cannot reuse them.
 
 Record engine/benchmark revisions, model artifact identities, hardware, runtime configuration,
-and successful document coverage alongside any published Chowder result. Development-run
-archives and unqualified generated Chowder results are not distributed in this checkout.
+and successful document coverage alongside any published Chowder result. The selected
+qualified result set above is retained; development-run archives stay outside this checkout.
 
 ### Running the Benchmark
 

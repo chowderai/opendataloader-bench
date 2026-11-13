@@ -19,6 +19,10 @@ import matplotlib.pyplot as plt
 DEFAULT_PREDICTION_ROOT = Path("prediction")
 DEFAULT_OUTPUT_PATH = Path("charts/benchmark.png")
 MIN_BAR_WIDTH = 0.01
+CHART_CONTEXT = (
+    "200 pages · Measurements from separate runs\n"
+    "Hardware/settings differ; see README for provenance"
+)
 
 # Colors for accuracy charts
 WINNER_COLOR = "#4C78A8"      # blue for 1st place
@@ -254,7 +258,7 @@ def _save_individual_chart(
     fig.suptitle(title, fontsize=24, y=0.998)
     fig.text(
         0.5, 0.955,
-        "200 pages \u00b7 Apple M4 \u00b7 32GB",
+        CHART_CONTEXT,
         ha="center", va="top", fontsize=15, color="gray",
         transform=fig.transFigure,
     )
@@ -305,7 +309,11 @@ def _save_grouped_quality_chart(
 
     fig.get_layout_engine().set(rect=(0, 0, 1, 0.91))
     fig.suptitle("Structure Quality by Metric", fontsize=24, y=0.998)
-    fig.text(0.5, 0.955, "200 pages \u00b7 Apple M4 \u00b7 32GB", ha="center", va="top", fontsize=15, color="gray", transform=fig.transFigure)
+    fig.text(
+        0.5, 0.955, CHART_CONTEXT,
+        ha="center", va="top", fontsize=15, color="gray",
+        transform=fig.transFigure,
+    )
     fig.savefig(output_path, dpi=200)
     plt.close(fig)
     logging.info("Saved quality chart to %s", output_path)
@@ -363,7 +371,11 @@ def generate_charts(prediction_root: Path, output_path: Path) -> Path:
     ax_right.set_title("Extraction Time Per Page", fontsize=14)
     fig.get_layout_engine().set(rect=(0, 0, 1, 0.91))
     fig.suptitle("PDF Document Structure Benchmark", fontsize=24, y=0.998)
-    fig.text(0.5, 0.955, "200 pages \u00b7 Apple M4 \u00b7 32GB", ha="center", va="top", fontsize=15, color="gray", transform=fig.transFigure)
+    fig.text(
+        0.5, 0.955, CHART_CONTEXT,
+        ha="center", va="top", fontsize=15, color="gray",
+        transform=fig.transFigure,
+    )
     fig.savefig(output_path, dpi=200)
     plt.close(fig)
     logging.info("Saved composite chart to %s", output_path)

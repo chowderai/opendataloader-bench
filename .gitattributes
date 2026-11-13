@@ -1,1 +1,5 @@
-
+# Keep verified measurement payloads byte-identical across checkout platforms.
+prediction/chowder/** -text
+# Preserve extracted Markdown whitespace and CSV line endings from the measured run.
+prediction/chowder/markdown/*.md -whitespace
+prediction/chowder/evaluation.csv -whitespace
