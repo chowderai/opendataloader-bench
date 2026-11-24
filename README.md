@@ -1,6 +1,6 @@
 # opendataloader-bench
 
-Chowder's maintained variant of [OpenDataLoader's benchmark](https://github.com/opendataloader-project/opendataloader-bench), with Chowder integration.
+This repository is derived from [OpenDataLoader’s benchmark](https://github.com/opendataloader-project/opendataloader-bench) and independently maintained by the Chowder team, with Chowder integration. We thank the original authors and contributors.
 
 This variant adds a Chowder PDF adapter, engine registration, and optional dependency setup.
 The evaluator, corpus, reference Markdown, and other-engine integrations come from upstream.
