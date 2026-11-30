@@ -1,19 +1,21 @@
 {
   "format_version": 1,
-  "run_id": "macos-cpu-2026-11-13",
-  "finished_utc": "2026-11-13T08:50:02Z",
-  "benchmark_source_revision": "69dbe83706516c77c6dcee08cabcb030d892857a",
-  "engine_source_revision": "b321e993c7755d80074786fd3d9db31e694eb7f6",
+  "run_id": "macos-cpu-2026-11-30",
+  "finished_utc": "2026-11-30T22:27:16Z",
+  "benchmark_source_revision": "d72d0735cbca1cba151cde6c35ae0de6e442f1f9",
+  "engine_source_revision": "0372537e92ff20e97e20bb27277d53986e25cf31",
   "engine_wheel": {
-    "filename": "chowder-0.0.1-cp312-abi3-macosx_11_0_arm64.whl",
-    "sha256": "aa5859aac9795c6c17d0aa040155acf757791d3c0b1ba5ceea19897ce46b6c0c",
-    "native_sha256": "29c35702b502bb39fe4a1d379df1788f04aa11a127f9ef7012b5ffca510eae44"
+    "filename": "chowder-0.1.0-cp312-abi3-macosx_11_0_arm64.whl",
+    "sha256": "fc3d663e17e68c35e2c085e9eb86c658deb8a3bbe125250c60e7bd09b98319fc",
+    "native_sha256": "50291fac54999def85fea508e407b8eedb8485af9ca05aa0ca7e8939ad05b23b",
+    "build_run": "https://github.com/chowderai/chowder/actions/runs/46202658429"
   },
   "hardware": {
     "processor": "Apple M2 Pro",
     "machine": "arm64",
     "logical_cpus": 10,
-    "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O"
+    "platform": "macOS-15.7.3-arm64-arm-64bit-Mach-O",
+    "model": "Mac14,12"
   },
   "python": "3.13.5 (main, Jul 11 2025, 22:26:07) [Clang 20.1.4 ]",
   "accelerator": "cpu",
@@ -102,91 +104,161 @@
       "fallback_reason": null
     }
   },
-  "catalog_sha256": "7e96e8a98a9be03b44864ae41fb8af678f3ec740e02310752b1b6052b60da62e",
+  "catalog_sha256": "a0b8f5952f7d33284d77abf9227698b283c369f66e29c7d33d5d0cb67e924293",
   "verified_cached_document_targets": [
     {
       "target": "document.layout.config",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 444,
+          "sha256": "2cbc3a72c92ed08851a47e90d18e26acd703c85897b267cda3a304bc0bc7686c"
+        },
+        {
           "name": "config.json",
           "bytes": 878,
           "sha256": "c6e67b6cdf64fa245779d0409bb994aa96e8c1790e15ec07a65843628e232180"
         }
       ],
-      "receipt_sha256": "02ca344c045d2415f4f3520dae5e614086269b17eb4c4b2bbb9322dc0af80cf9"
+      "receipt_sha256": "8047387bddf632610666658a27c978f579b4524ced41828775bef64d791423fa"
     },
     {
       "target": "document.layout.graph",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 444,
+          "sha256": "2cbc3a72c92ed08851a47e90d18e26acd703c85897b267cda3a304bc0bc7686c"
+        },
+        {
           "name": "model.onnx",
           "bytes": 171220471,
           "sha256": "59c81a3a2923042d85034ffc487f8f47e4854117e879aef89b2b9f728fb4922a"
         }
       ],
-      "receipt_sha256": "44cbc17cd28edb0793b238a3666ed6b1aa8342344f57b3e1f4bee74922774291"
+      "receipt_sha256": "3ad1538cc835f4aac32e05d15a5185a382297081db355c99bbb4e448c9735315"
     },
     {
       "target": "document.ocr.detector",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11422,
+          "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 575,
+          "sha256": "85e15e2f7ee4178af31c81f9c91f48f09b29b84e06e79896407f06ba9c15fae8"
+        },
+        {
           "name": "ch_PP-OCRv5_det_mobile.onnx",
           "bytes": 4819576,
           "sha256": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae"
         }
       ],
-      "receipt_sha256": "04473f1ebc0d4938c8d64249a555f61c1ef0e10dcfce4219dc4b326111994468"
+      "receipt_sha256": "0920e80019303eb3f42a8bc860bf0617e7ffec1f53355ebb44e9d7e5634b8a6a"
     },
     {
       "target": "document.ocr.detector-mnn",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11422,
+          "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 575,
+          "sha256": "85e15e2f7ee4178af31c81f9c91f48f09b29b84e06e79896407f06ba9c15fae8"
+        },
+        {
           "name": "ch_PP-OCRv5_det_mobile.mnn",
           "bytes": 4739056,
           "sha256": "945745e4ee741fca2cce057c1f900132516425120b6d62e2d76a8e7fda0d8018"
         }
       ],
-      "receipt_sha256": "874081c19388115230a98fd43aaa375049dd93b7fb65cbe5613a3fb7a763942f"
+      "receipt_sha256": "90a7e076cbfaeb74d28a9ec64dafe748090ac2b05822ef464eb48777b2fa979b"
     },
     {
       "target": "document.ocr.dictionary",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11422,
+          "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 575,
+          "sha256": "85e15e2f7ee4178af31c81f9c91f48f09b29b84e06e79896407f06ba9c15fae8"
+        },
+        {
           "name": "ppocrv5_en_dict.txt",
           "bytes": 1416,
           "sha256": "e025a66d31f327ba0c232e03f407ae8d105e1e709e7ccb3f408aa778c24e70d6"
         }
       ],
-      "receipt_sha256": "14ba939c04260764fb47af2d1defd6d9d0b1b27e93e4aa6c060ab6e3adf05446"
+      "receipt_sha256": "ccc9c52e00177d4af24916f693ad5d11dc7d4760ec2f7159ada79544760894ae"
     },
     {
       "target": "document.ocr.recognizer",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11422,
+          "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 575,
+          "sha256": "85e15e2f7ee4178af31c81f9c91f48f09b29b84e06e79896407f06ba9c15fae8"
+        },
+        {
           "name": "en_PP-OCRv5_rec_mobile.onnx",
           "bytes": 7872351,
           "sha256": "c3461add59bb4323ecba96a492ab75e06dda42467c9e3d0c18db5d1d21924be8"
         }
       ],
-      "receipt_sha256": "e097c9f03df942b2eff319a539b6bea1242926fdfcff4dda2f59c5c0e8b5115b"
+      "receipt_sha256": "651ce06abea605964db3f26119efc3f8e4bda43bf59f7196ed5973d58e760800"
     },
     {
       "target": "document.ocr.recognizer-mnn",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11422,
+          "sha256": "3e0af25fdd06aa9586ae97adb00ea927ebe5a3805ac77d2d3a81ce5f55693333"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 575,
+          "sha256": "85e15e2f7ee4178af31c81f9c91f48f09b29b84e06e79896407f06ba9c15fae8"
+        },
+        {
           "name": "en_PP-OCRv5_rec_mobile.mnn",
           "bytes": 7823868,
           "sha256": "f3b9c63beee5a6c823bd350943882b7edd09aa3bc610dab230aad124a36dffb5"
         }
       ],
-      "receipt_sha256": "2fb45d5f84a88ec655665b2bbfa35f1f1297f1abaa980ff3611924b84ec36a9d"
+      "receipt_sha256": "b41488b4836d9368f8d25fd32a45c9abbc25183c6c5d2aae8ad3f7e4538ff653"
     },
     {
       "target": "document.table.tatr",
@@ -196,6 +268,11 @@
           "name": "LICENSE",
           "bytes": 1141,
           "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 448,
+          "sha256": "03e1c3aa5d37936ecfda54cea6b9c2644fe2cc6b2a8b796f2d1924115f10fac3"
         },
         {
           "name": "PROVENANCE.md",
@@ -218,40 +295,59 @@
           "sha256": "7e2fb1842132484a9d20d37743c4e5d873422c12cafc84aa84b814d1d3789d71"
         }
       ],
-      "receipt_sha256": "e35327bb175c7df4f3d9d26582c312b506237d9ce52966e872adc47d7e18d190"
+      "receipt_sha256": "4c2c53a9389510c6d56a1a559590bf096f02b12cf36fd1e6b19518fc536ea760"
     },
     {
       "target": "document.triage.graph",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11408,
+          "sha256": "499eb5b9698a978e8e41709d767575a53844f613fe523d53a2192b224d7b136a"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 553,
+          "sha256": "f93953f411ea98a9c97dac020a8f4d30b5c151b969c744821cddbace55bee239"
+        },
+        {
           "name": "triage_fp32.onnx",
           "bytes": 6421483,
           "sha256": "4f7c6b27901b16abf96fd924eaa684ca9d596971978e3c5ed9b70621bd17ff77"
         }
       ],
-      "receipt_sha256": "e56b8a9c6617febf805665f7c5564fbf74d967354da58fa7b50edf3b37ae4f09"
+      "receipt_sha256": "653d7b20a1ecf48010f17754c7dafae6a58a4655c01e96bca9ad757347358d0c"
     },
     {
       "target": "document.triage.threshold",
       "variant": "default",
       "files": [
         {
+          "name": "LICENSE.txt",
+          "bytes": 11408,
+          "sha256": "499eb5b9698a978e8e41709d767575a53844f613fe523d53a2192b224d7b136a"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 553,
+          "sha256": "f93953f411ea98a9c97dac020a8f4d30b5c151b969c744821cddbace55bee239"
+        },
+        {
           "name": "config.json",
           "bytes": 1203,
           "sha256": "32613d6d6cf397fa82708bf1af80c9da4f421a17dbc5da2ffe5708fec0ec30d1"
         }
       ],
-      "receipt_sha256": "69493ec718c41eec95fad17349d5f6eae1484e4154386df22e428937f9aa6625"
+      "receipt_sha256": "688875f43b30da10e105f4e50e37768364fb11bb45e01eeb8d680a36a681d9d6"
     }
   ],
   "model_receipt_scope": "These are cached document targets verified against the shipped catalog; not every model is exercised by every page.",
   "installed_packages": {
-    "PyYAML": "6.0.3",
-    "RapidFuzz": "3.14.3",
     "aiohappyeyeballs": "2.7.1",
     "aiohttp": "3.14.5",
     "aiosignal": "1.4.0",
+    "annotated-types": "0.8.0",
     "anyio": "4.16.0",
     "apted": "1.0.3",
     "attrs": "26.1.0",
@@ -259,9 +355,11 @@
     "boto3": "1.44.2",
     "botocore": "1.44.2",
     "certifi": "2026.10.23",
-    "chowder": "0.0.1",
+    "cffi": "2.1.1",
+    "chowder": "0.1.0",
     "click": "8.5.1",
     "contourpy": "1.4.0",
+    "cryptography": "50.0.2",
     "cycler": "0.12.1",
     "filelock": "4.2.10",
     "flatbuffers": "25.12.19",
@@ -277,12 +375,19 @@
     "huggingface_hub": "2.4.0",
     "idna": "3.20",
     "jmespath": "1.1.0",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
     "kiwisolver": "1.5.1",
     "lxml": "6.1.0",
+    "markdown-it-py": "4.3.0",
     "matplotlib": "3.10.8",
+    "mcp": "2.3.0",
+    "mcp-types": "2.3.0",
+    "mdurl": "0.1.2",
     "multidict": "7.2.1",
     "numpy": "2.5.4",
     "onnxruntime": "1.31.1",
+    "opentelemetry-api": "1.45.2",
     "packaging": "26.3",
     "pandas": "3.1.1",
     "pillow": "13.0.0",
@@ -292,16 +397,31 @@
     "protobuf": "7.36.2",
     "py-cpuinfo": "9.0.0",
     "pyarrow": "26.0.1",
+    "pycparser": "3.12",
+    "pydantic": "2.13.4",
+    "pydantic_core": "2.46.4",
+    "Pygments": "2.21.0",
+    "PyJWT": "2.15.1",
     "pyparsing": "3.3.3",
     "pypdfium2": "5.13.0",
     "python-dateutil": "2.9.0.post0",
+    "python-multipart": "0.0.34",
+    "PyYAML": "6.0.3",
+    "RapidFuzz": "3.14.3",
+    "referencing": "0.37.0",
+    "rich": "14.3.4",
+    "rpds-py": "2026.9.1",
     "s3transfer": "0.19.3",
     "six": "1.17.0",
     "soupsieve": "4.1",
+    "sse-starlette": "3.7.1",
+    "starlette": "1.10.0",
     "tqdm": "4.70.1",
     "truststore": "0.10.5",
+    "typing-inspection": "0.4.5",
     "typing_extensions": "4.16.0",
     "urllib3": "2.8.0",
+    "uvicorn": "0.55.0",
     "yarl": "1.25.1"
   },
   "corpus_sha256": {
@@ -541,9 +661,9 @@
     }
   },
   "timing": {
-    "parsing_seconds": 141.2278470993042,
-    "seconds_per_document": 0.706139235496521,
-    "wrapper_and_evaluation_seconds": 144.97578183398582,
+    "parsing_seconds": 147.76064896583557,
+    "seconds_per_document": 0.7388032448291778,
+    "wrapper_and_evaluation_seconds": 152.57408970827237,
     "scope": "One CPU run, including model/session initialization; no model download timing. All 200 inputs have one page.",
     "comparison": "Other engines retain upstream measurements on different hardware/settings; these timings are not a controlled cross-engine comparison."
   }

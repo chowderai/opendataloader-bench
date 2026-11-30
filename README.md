@@ -27,7 +27,7 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 | Engine | Overall | Reading Order | Table | Heading | Recorded time (s/page) | License |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| **chowder** | **0.937** | **0.958** | **0.942** | **0.880** | 0.706 | Apache-2.0 |
+| **chowder** | **0.937** | **0.958** | **0.942** | **0.880** | 0.739 | Apache-2.0 |
 | opendataloader-hybrid | 0.907 | 0.934 | 0.928 | 0.821 | 0.463 | Apache-2.0 |
 | nutrient | 0.885 | 0.925 | 0.708 | 0.819 | 0.008 | Commercial |
 | docling | 0.882 | 0.898 | 0.887 | 0.824 | 0.762 | MIT |
@@ -47,19 +47,22 @@ The evaluation pipeline is modular—add new engines, corpora, or metrics with m
 
 ### Measurement context
 
-**Chowder:** 2026-11-13, Mac Mini / Apple M2 Pro, CPU (`CHOWDER_ACCEL=cpu`), Python 3.13.5,
-PDFium 5.13.0 and ONNX Runtime 1.31.1. The optimized macOS wheel was built from engine revision
-`b321e993c7755d80074786fd3d9db31e694eb7f6`; benchmark source revision
-`69dbe83706516c77c6dcee08cabcb030d892857a` produced the selected outputs.
+**Chowder 0.1.0** ran on 2026-11-30 on an Apple M2 Pro CPU (`CHOWDER_ACCEL=cpu`)
+with Python 3.13.5, pypdfium2 5.13.0 and ONNX Runtime 1.31.1.
+The [verified macOS release wheel](https://github.com/chowderai/chowder/actions/runs/46202658429) was built from
+engine revision `0372537e92ff20e97e20bb27277d53986e25cf31`. Benchmark revision `d72d0735cbca1cba151cde6c35ae0de6e442f1f9`
+produced the selected outputs.
 
-All 200 one-page PDFs produced complete Markdown and evaluation records with no missing
-predictions. Exact scores are overall **0.937262**, reading order **0.957620**, table structure
-**0.941990**, and headings **0.880486**. Eligible counts are 200 for reading order, 42 for tables,
-and 107 for headings. All four Chowder CI quality floors passed.
+All 200 one-page PDFs produced complete Markdown and evaluation records. Scores were
+**0.937262** overall, **0.957620** for reading order,
+**0.941990** for table structure, and **0.880486** for headings.
+Eligible counts were 200 for reading order, 42 for tables, and 107 for headings.
+All four Chowder CI quality floors passed.
 
-Parsing took **141.228 seconds**, or **0.706 seconds/page**. This single run includes model/session
-initialization, uses cached verified model files, and bypasses SQL's durable parse-result cache.
-It does not measure anonymous cold downloads. The full wrapper and evaluation took 144.976 seconds.
+Parsing took **147.761 seconds**, or **0.739 seconds/page**.
+The run included model and session initialization, used cached verified model files, and bypassed
+SQL's durable parse-result cache. The [Chowder 0.0.1 measurement](https://github.com/chowderai/opendataloader-bench/tree/129f9c0af791398dfcc9b314a4d16cb6dbaafcbe#measurement-context)
+used the same PDF corpus.
 
 **Other engines:** results and timings are retained unchanged from
 [upstream](https://github.com/opendataloader-project/opendataloader-bench/tree/7af1d8f4d0c09f51ea1a5c6ba5f66e993286d109).
