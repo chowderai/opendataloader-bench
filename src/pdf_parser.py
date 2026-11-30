@@ -17,6 +17,8 @@ from pathlib import Path
 import time
 from typing import List, Optional
 
+from importlib.metadata import version
+
 import cpuinfo
 
 from engine_registry import ENGINES, ENGINE_DISPATCH
@@ -36,7 +38,7 @@ def process_markdown(
     """
     project_root = Path(__file__).parent.parent.resolve()
 
-    engine_version = ENGINES[engine_name]
+    engine_version = version("chowder") if engine_name == "chowder" else ENGINES[engine_name]
     input_dir = Path(input_dir_name).resolve()
     output_dir = project_root / "prediction" / engine_name / "markdown"
     output_dir.mkdir(parents=True, exist_ok=True)
