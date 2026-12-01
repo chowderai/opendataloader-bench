@@ -6,27 +6,26 @@ This is the Chowder-maintained variant of the [OpenDataLoader Benchmark](https:/
 
 ## Benchmark results
 
-| Engine | Overall | Reading Order | Table | Heading | Recorded time (s/page) | License |
-| --- | ---: | ---: | ---: | ---: | ---: | --- |
-| **chowder** | **0.937** | **0.958** | **0.942** | **0.880** | 0.739 | Apache-2.0 |
-| opendataloader-hybrid | 0.907 | 0.934 | 0.928 | 0.821 | 0.463 | Apache-2.0 |
-| nutrient | 0.885 | 0.925 | 0.708 | 0.819 | 0.008 | Commercial |
-| docling | 0.882 | 0.898 | 0.887 | 0.824 | 0.762 | MIT |
-| marker | 0.861 | 0.890 | 0.808 | 0.796 | 53.932 | GPL-3.0 |
-| unstructured-hires | 0.841 | 0.904 | 0.588 | 0.749 | 3.008 | Apache-2.0 |
-| edgeparse | 0.837 | 0.894 | 0.717 | 0.706 | 0.036 | Apache-2.0 |
-| opendataloader | 0.831 | 0.902 | 0.489 | 0.739 | 0.015 | Apache-2.0 |
-| mineru | 0.831 | 0.857 | 0.873 | 0.743 | 5.962 | AGPL-3.0 |
-| pymupdf4llm | 0.732 | 0.885 | 0.401 | 0.412 | 0.091 | AGPL-3.0 |
-| unstructured | 0.686 | 0.882 | 0.000 | 0.388 | 0.077 | Apache-2.0 |
-| markitdown | 0.589 | 0.844 | 0.273 | 0.000 | 0.114 | MIT |
-| liteparse | 0.576 | 0.866 | 0.000 | 0.000 | 1.061 | Apache-2.0 |
+| Engine | Overall | Reading Order | Table | Heading | License |
+| --- | ---: | ---: | ---: | ---: | --- |
+| **chowder** | **0.937** | **0.958** | **0.942** | **0.880** | Apache-2.0 |
+| opendataloader-hybrid | 0.907 | 0.934 | 0.928 | 0.821 | Apache-2.0 |
+| nutrient | 0.885 | 0.925 | 0.708 | 0.819 | Commercial |
+| docling | 0.882 | 0.898 | 0.887 | 0.824 | MIT |
+| marker | 0.861 | 0.890 | 0.808 | 0.796 | GPL-3.0 |
+| unstructured-hires | 0.841 | 0.904 | 0.588 | 0.749 | Apache-2.0 |
+| edgeparse | 0.837 | 0.894 | 0.717 | 0.706 | Apache-2.0 |
+| opendataloader | 0.831 | 0.902 | 0.489 | 0.739 | Apache-2.0 |
+| mineru | 0.831 | 0.857 | 0.873 | 0.743 | AGPL-3.0 |
+| pymupdf4llm | 0.732 | 0.885 | 0.401 | 0.412 | AGPL-3.0 |
+| unstructured | 0.686 | 0.882 | 0.000 | 0.388 | Apache-2.0 |
+| markitdown | 0.589 | 0.844 | 0.273 | 0.000 | MIT |
+| liteparse | 0.576 | 0.866 | 0.000 | 0.000 | Apache-2.0 |
 
 Scores range from 0 to 1, with higher values indicating better quality. Reading Order measures
 text sequence, Table uses TEDS to measure table structure and cell text, and Heading measures
 heading hierarchy.
-Bold marks the highest recorded quality score in each column. Recorded times come from
-different hardware and settings, so they do not support a controlled speed comparison.
+Bold marks the highest recorded quality score in each column.
 See the [upstream metric definitions](https://github.com/opendataloader-project/opendataloader-bench/blob/7af1d8f4d0c09f51ea1a5c6ba5f66e993286d109/README.md#3-metrics).
 
 ### Measurement context
@@ -48,10 +47,10 @@ The run included model and session initialization, used cached verified model fi
 SQL's durable parse-result cache. The [Chowder 0.0.1 measurement](https://github.com/chowderai/opendataloader-bench/tree/129f9c0af791398dfcc9b314a4d16cb6dbaafcbe#measurement-context)
 used the same PDF corpus.
 
-**Other engines:** the table and charts use the recorded results and timings from the pinned
-upstream revision. The engines were measured in separate runs with different hardware, versions,
-and CPU or GPU settings. Their original metadata is in the `evaluation.json` and `summary.json`
-files under [`prediction/`](prediction/).
+**Other engines:** the quality scores come from the pinned upstream revision. Separate runs used
+different hardware, versions, and CPU or GPU settings, so the recorded timings do not support a
+head-to-head speed comparison. The original timings and metadata are available in each engine’s
+`evaluation.json` and `summary.json` files under [`prediction/`](prediction/).
 
 [Chowder provenance](prediction/chowder/provenance.json) records the wheel hash, corpus hashes,
 model identities, runtime configuration and installed dependency versions.
