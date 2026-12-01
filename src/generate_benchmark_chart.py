@@ -308,8 +308,10 @@ def generate_charts(prediction_root: Path, output_path: Path) -> Path:
     teds_values = [engine.teds for engine in engines]
     mhs_values = [engine.mhs for engine in engines]
 
+    if not output_path.suffix:
+        output_path = output_path.with_suffix(".png")
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    suffix = "".join(output_path.suffixes) or ".png"
+    suffix = "".join(output_path.suffixes)
     stem = output_path.stem
 
     # --- Chart 1: Overall accuracy ---
