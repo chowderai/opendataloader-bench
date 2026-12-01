@@ -44,8 +44,7 @@ All four Chowder CI quality floors passed.
 
 Parsing took **147.761 seconds**, or **0.739 seconds/page**.
 The run included model and session initialization, used cached verified model files, and bypassed
-SQL's durable parse-result cache. The [Chowder 0.0.1 measurement](https://github.com/chowderai/opendataloader-bench/blob/129f9c0af791398dfcc9b314a4d16cb6dbaafcbe/prediction/chowder/provenance.json)
-used the same PDF corpus.
+SQL's durable parse-result cache.
 
 **Other engines:** the quality scores come from the pinned upstream revision. Separate runs used
 different hardware, versions, and CPU or GPU settings, so the recorded timings do not support a
