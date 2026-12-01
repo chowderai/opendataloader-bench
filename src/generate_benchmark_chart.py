@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import shutil
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Dict, List, Optional, Sequence, Tuple
@@ -27,9 +28,6 @@ CHART_CONTEXT = (
 # Colors for accuracy charts
 WINNER_COLOR = "#4C78A8"      # blue for 1st place
 OTHER_COLOR = "#94A3B8"       # medium slate for others
-# Colors for time chart
-TIME_WINNER_COLOR = "#F28E2C" # orange for 1st place
-TIME_OTHER_COLOR = "#FDBA74"  # medium orange for others
 
 
 @dataclass
@@ -44,7 +42,6 @@ class EngineMetrics:
     teds_s: Optional[float]
     mhs: Optional[float]
     mhs_s: Optional[float]
-    elapsed_per_page: Optional[float]
 
 
 def _load_evaluation_metrics(prediction_root: Path) -> List[EngineMetrics]:
@@ -74,7 +71,6 @@ def _load_evaluation_metrics(prediction_root: Path) -> List[EngineMetrics]:
         scores = payload.get("metrics", {}).get("score", {})
         summary = payload.get("summary", {})
         engine_name = summary.get("engine_name", "unknown")
-        elapsed_per_page = summary.get("elapsed_per_doc")
         engines.append(
             EngineMetrics(
                 label=engine_name,
@@ -85,7 +81,6 @@ def _load_evaluation_metrics(prediction_root: Path) -> List[EngineMetrics]:
                 teds_s=_as_float(scores.get("teds_s_mean")),
                 mhs=_as_float(scores.get("mhs_mean")),
                 mhs_s=_as_float(scores.get("mhs_s_mean")),
-                elapsed_per_page=_as_float(elapsed_per_page),
             )
         )
 
@@ -211,34 +206,6 @@ def _plot_grouped_metric(
     ax.legend(fontsize=10)
 
 
-def _plot_time_metric(
-    ax,
-    engines: List[EngineMetrics],
-    values: List[Optional[float]],
-) -> None:
-    """Plot extraction time per page as horizontal bars (fastest at top)."""
-
-    sortable = list(zip(engines, values))
-    sortable.sort(
-        key=lambda item: (
-            item[1] is None,
-            item[1] if item[1] is not None else float("inf"),
-        )
-    )
-    sorted_engines = [engine for engine, _ in sortable]
-    sorted_values = [value for _, value in sortable]
-
-    labels = [engine.label for engine in sorted_engines]
-    clean_values = [max(value or 0.001, 0.001) for value in sorted_values]
-    colors = [TIME_WINNER_COLOR if i == 0 else TIME_OTHER_COLOR for i in range(len(labels))]
-    bars = ax.barh(labels, clean_values, color=colors)
-    _add_value_labels(ax, bars, sorted_values)
-    ax.set_xscale("log")
-    ax.set_xlabel("Seconds (log scale)", fontsize=15)
-    ax.invert_yaxis()
-    ax.tick_params(axis="y", labelsize=14)
-
-
 def _save_individual_chart(
     plotter: Callable[..., None],
     plot_args: Sequence[object],
@@ -340,7 +307,6 @@ def generate_charts(prediction_root: Path, output_path: Path) -> Path:
     nid_values = [engine.nid for engine in engines]
     teds_values = [engine.teds for engine in engines]
     mhs_values = [engine.mhs for engine in engines]
-    elapsed_values = [engine.elapsed_per_page for engine in engines]
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     suffix = "".join(output_path.suffixes) or ".png"
@@ -356,31 +322,14 @@ def generate_charts(prediction_root: Path, output_path: Path) -> Path:
         num_engines=num_engines,
     )
     logging.info("Saved overall chart to %s", overall_path)
+    shutil.copyfile(overall_path, output_path)
+    logging.info("Saved benchmark chart to %s", output_path)
 
     # --- Chart 2: Grouped NID / TEDS / MHS ---
     _save_grouped_quality_chart(
         engines, nid_values, teds_values, mhs_values,
         output_path.parent / f"{stem}_quality{suffix}",
     )
-
-    # --- Composite: Overall | Speed ---
-    fig_h = max(5, num_engines * 0.75 + 2.5)
-    fig, (ax_left, ax_right) = plt.subplots(1, 2, figsize=(16, fig_h), constrained_layout=True)
-    _plot_single_metric(ax_left, engines, overall_values, "Extraction Accuracy")
-    _plot_time_metric(ax_right, engines, elapsed_values)
-    ax_right.set_title("Extraction Time Per Page", fontsize=14)
-    fig.get_layout_engine().set(rect=(0, 0, 1, 0.91))
-    fig.suptitle("PDF Document Structure Benchmark", fontsize=24, y=0.998)
-    fig.text(
-        0.5, 0.955, CHART_CONTEXT,
-        ha="center", va="top", fontsize=15, color="gray",
-        transform=fig.transFigure,
-    )
-    fig.savefig(output_path, dpi=200)
-    plt.close(fig)
-    logging.info("Saved composite chart to %s", output_path)
-
-    logging.info("Saved benchmark charts")
 
     # Individual metric charts
     chart_specs: List[Tuple[str, str, Callable[..., None], Tuple[object, ...]]] = [
@@ -401,12 +350,6 @@ def generate_charts(prediction_root: Path, output_path: Path) -> Path:
             "Heading Level (MHS)",
             _plot_single_metric,
             (engines, mhs_values, ""),
-        ),
-        (
-            "extraction-time",
-            "Extraction Time Per Page",
-            _plot_time_metric,
-            (engines, elapsed_values),
         ),
     ]
 
