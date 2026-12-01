@@ -23,7 +23,8 @@ This is the Chowder-maintained variant of the [OpenDataLoader Benchmark](https:/
 | liteparse | 0.576 | 0.866 | 0.000 | 0.000 | 1.061 | Apache-2.0 |
 
 Scores range from 0 to 1, with higher values indicating better quality. Reading Order measures
-text sequence, Table measures table structure, and Heading measures heading hierarchy.
+text sequence, Table uses TEDS to measure table structure and cell text, and Heading measures
+heading hierarchy.
 Bold marks the highest recorded quality score in each column. Recorded times come from
 different hardware and settings, so they do not support a controlled speed comparison.
 See the [upstream metric definitions](https://github.com/opendataloader-project/opendataloader-bench/blob/7af1d8f4d0c09f51ea1a5c6ba5f66e993286d109/README.md#3-metrics).
@@ -38,7 +39,7 @@ produced the selected outputs.
 
 All 200 one-page PDFs produced complete Markdown and evaluation records. Scores were
 **0.937262** overall, **0.957620** for reading order,
-**0.941990** for table structure, and **0.880486** for headings.
+**0.941990** for tables (TEDS), and **0.880486** for headings.
 Eligible counts were 200 for reading order, 42 for tables, and 107 for headings.
 All four Chowder CI quality floors passed.
 
@@ -61,7 +62,6 @@ provenance and the manifest itself are supplemental records.
 ## Running Chowder
 
 Install Python 3.13 or later, Git LFS, and [uv](https://docs.astral.sh/uv/getting-started/installation/).
-Follow the [Chowder README](https://github.com/chowderai/chowder#readme) for native build prerequisites.
 The benchmark resolves Chowder from a sibling checkout named `chowder`, including when resolving
 base dependencies.
 
@@ -77,7 +77,15 @@ git lfs install
 git lfs pull
 ```
 
-Install the Chowder adapter dependencies, test the adapter, and rerun the benchmark on CPU.
+From the sibling `chowder` checkout, follow Chowder’s
+[source development guide](https://github.com/chowderai/chowder/blob/main/CONTRIBUTING.md#source-development)
+to install the native build prerequisites, build the pinned native reader libraries, and load
+the generated `build.env`. This exports `FFMPEG_DIR`. Keep the generated native libraries in
+place while using the editable checkout.
+
+Return to `opendataloader-bench` in the same shell so the environment is available to
+`uv sync`. Install the Chowder adapter dependencies, test the adapter, and rerun the
+benchmark on CPU.
 
 ```sh
 uv sync --extra chowder --extra dev
