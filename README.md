@@ -106,11 +106,7 @@ outputs are removed before parsing so a failed run cannot reuse them.
 For general runner options and setup for other engines, see the
 [upstream reproduction guide](https://github.com/opendataloader-project/opendataloader-bench/blob/7af1d8f4d0c09f51ea1a5c6ba5f66e993286d109/README.md#4-reproduce-the-benchmark).
 
-## Charts and raw results
-
-![Benchmark comparison](charts/benchmark.png)
-
-![Quality breakdown](charts/benchmark_quality.png)
+## Raw results
 
 The [Chowder evaluation](prediction/chowder/evaluation.json) includes the exact scores and document-level
 results. Each engine's evaluation and run summary are available under [`prediction/`](prediction/).
